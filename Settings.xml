@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding>
+	<Mode mode="LIST">
+		<Arg boolean="false"/>
+		<Arg string="mirage/"/>
+	</Mode>
+	<Accounts lastAccountName="irmoathlete#7982" lastRealm="PC">
+		<Account accountName="irmoathlete" sessionID=""/>
+		<Account accountName="irmoathlete#7982"/>
+		<Account accountName="DarthSieger"/>
+		<Account accountName="VxMojoJojo"/>
+		<Account accountName="VxLoki"/>
+	</Accounts>
+	<SharedItems>
+		<Item>
+			Rarity: RARE
+Eagle Shelter
+Great Crown
+Item Level: 80
+Quality: 20
+Sockets: R-R-G-R
+LevelReq: 53
+Implicits: 1
+{crafted}blood and sand has 40% increased buff effect
+37% increased Armour and Energy Shield
++50 to maximum Life
++58 to maximum Mana
++33% to Fire Resistance
++41% to Cold Resistance
+14% increased Stun and Block Recovery
+{crafted}+19% to Cold and Lightning Resistances
+		</Item>
+		<ItemSet title="Hollow Palm Items">
+			<Item slotName="Flask 2">
+				Rarity: NORMAL
+Small Life Flask
+Unique ID: 16c37a470b8a3b788ee71014075e367d28cca91d9e3c8e021cf1f3cbd084c0ab
+Item Level: 1
+Quality: 0
+Implicits: 0
+			</Item>
+			<Item slotName="Flask 4">
+				Rarity: MAGIC
+Wide Quicksilver Flask of the Crystal
+Unique ID: f4d7c93ba7cd4f00f994d743918af6946560ed79b2fe48ec4f0948465f80afa2
+Item Level: 2
+Quality: 20
+LevelReq: 4
+Implicits: 1
+{crafted}Used when Charges reach full
++19 to Maximum Charges
+24% additional Elemental Resistances during Effect
+			</Item>
+			<Item slotName="Amulet">
+				Rarity: UNIQUE
+Astramentis
+Onyx Amulet
+Unique ID: ce5bcf0e9ced58669419a314bf1e2d07d21ae9114337bc7c463a3e5373b43417
+Item Level: 85
+LevelReq: 20
+Implicits: 2
+{crafted}Allocates Divine Judgement
++19 to all Attributes
++117 to all Attributes
+-4 Physical Damage taken from Attack Hits
+			</Item>
+			<Item slotName="Flask 1">
+				Rarity: NORMAL
+Small Life Flask
+Unique ID: 96dd54454d117129ba8a825fc1085049fccf971903cdab55c4649cfa99671183
+Item Level: 1
+Quality: 0
+Implicits: 0
+			</Item>
+			<Item slotName="Body Armour">
+				Rarity: UNIQUE
+Briskwrap
+Sun Leather
+Evasion: 514
+EvasionBasePercentile: 0.3621
+Unique ID: 8bc570c3f37777180019b736cfa25f483025942697e935668501bd219c73366f
+Item Level: 81
+Quality: 0
+Sockets: R-G-R-R-B-R
+LevelReq: 32
+Implicits: 1
+46% increased Damage
+15% increased Dexterity
++169 to Evasion Rating
++37% to Cold Resistance
+87% increased Mana Recovery from Flasks
+1% increased Damage per 15 Dexterity
+Corrupted
+			</Item>
+			<Item slotName="Belt">
+				Rarity: UNIQUE
+Darkness Enthroned
+Stygian Vise
+Unique ID: 37ff447ff34972dca505580d7848be4cfa1ec7cf3e6ee669724c684d19755f0d
+Item Level: 86
+Sockets: A A
+Implicits: 1
+Has 1 Abyssal Socket
+Has 1 Abyssal Socket
+75% increased Effect of Socketed Abyss Jewels
+			</Item>
+			<Item slotName="Belt Abyssal Socket 2">
+				Rarity: RARE
+Grim Iridescence
+Hypnotic Eye Jewel
+Unique ID: ea849c686089e3c62260685296c3c8c8bbb1ab543d7791cea7dd937aa0e0c9a8
+Item Level: 81
+Implicits: 0
+{fractured}+10 to Dexterity and Intelligence
++24 to maximum Life
+Regenerate 11 Life per second
++2% Chance to Block Spell Damage if you were Damaged by a Hit Recently
+			</Item>
+			<Item slotName="Ring 1">
+				Rarity: UNIQUE
+Call of the Void
+Sapphire Ring
+Unique ID: 9be8cb3c890a67e645190679c3912be853bd5389e5401e30fde18b9498edb316
+Shaper Item
+Elder Item
+Item Level: 87
+LevelReq: 16
+Implicits: 1
+8% increased Attack Speed
++20% to Cold Resistance
+All Damage with Hits can Chill
+All Damage Taken from Hits can Chill you
+Enemies Chilled by your Hits can be Shattered as though Frozen
+Enemies Chilled by your Hits lessen their Damage dealt by half of Chill Effect
+Corrupted
+			</Item>
+			<Item slotName="Boots">
+				Rarity: UNIQUE
+Seven-League Step
+Rawhide Boots
+Evasion: 15
+EvasionBasePercentile: 0.4
+Unique ID: f4c72adb3972f74716a6a8f57786ad5eb69c9aeb7e50435fff2c919f2f963604
+Item Level: 83
+Quality: 0
+Sockets: B-R-B-B
+Implicits: 0
+50% increased Movement Speed
+			</Item>
+			<Item slotName="Flask 3">
+				Rarity: MAGIC
+Apprentice&apos;s Quicksilver Flask of the Hare
+Unique ID: 3c261641d1539be4965f42f2e3bbbbb4f3a1e2677d83c0bd6f6941dd25a05dda
+Item Level: 15
+Quality: 0
+LevelReq: 11
+Implicits: 1
+{crafted}Used when Charges reach full
+15% reduced Charges per use
+7% increased Movement Speed during Effect
+			</Item>
+			<Item slotName="Helmet">
+				Rarity: UNIQUE
+Thrillsteel
+Barbute Helmet
+Armour: 96
+ArmourBasePercentile: 0.1739
+Unique ID: ad507069e3bdb96127b80166932c648bd8b0cf618de45eb901a9c7941ef2f4c4
+Item Level: 83
+Quality: 0
+Sockets: G-R R B
+LevelReq: 18
+Implicits: 2
+Socketed Skill Gems get a 90% Cost &amp; Reservation Multiplier
+5% increased maximum Life
+Onslaught
+Corrupted
+			</Item>
+			<Item slotName="Flask 5">
+				Rarity: NORMAL
+Quicksilver Flask
+Unique ID: 585a3dcfe1e9c8cb17bca71ad6ca1d3bb981fce4930966bc44c8c2ec6a7ab45c
+Item Level: 9
+Quality: 0
+LevelReq: 4
+Implicits: 0
+			</Item>
+			<Item slotName="Belt Abyssal Socket 1">
+				Rarity: RARE
+Grim Leer
+Searching Eye Jewel
+Unique ID: e8c567c739b0e6033ea0c620ed8341b302bd946088a437dc553e0f8c7918daa3
+Item Level: 81
+Implicits: 0
+{fractured}+16 to Dexterity
++13 to Strength
++24 to maximum Life
++25 to maximum Mana
+			</Item>
+			<Item slotName="Ring 2">
+				Rarity: UNIQUE
+Le Heup of All
+Iron Ring
+Unique ID: 67cf0701296b4c332fdc856accb4051b40e3bf5e84d0e16b62f8b56b83ae7244
+Item Level: 79
+LevelReq: 24
+Implicits: 1
+Adds 1 to 4 Physical Damage to Attacks
++29 to all Attributes
+29% increased Damage
+28% increased Rarity of Items found
++24% to all Elemental Resistances
+			</Item>
+		</ItemSet>
+	</SharedItems>
+	<Misc betaTest="false" connectionProtocol="0" colorNegative="^xDD0022" thousandsSeparator="," showThousandsSeparators="true" colorPositive="^x33FF77" buildSortMode="NAME" showPublicBuilds="true" edgeSearchHighlight="true" POESESSID="" showTitlebarName="true" invertSliderScrollDirection="false" disableDevAutoSave="false" colorHighlight="^xFF0000" slotOnlyTooltips="true" defaultCharLevel="1" showWarnings="true" decimalSeparator="." defaultGemQuality="0" defaultItemAffixQuality="0.5" nodePowerTheme="RED/BLUE"/>
+</PathOfBuilding>

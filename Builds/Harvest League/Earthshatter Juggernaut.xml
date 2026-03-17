@@ -1,0 +1,1058 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding>
+	<Build level="91" targetVersion="3_0" banditNormal="None" bandit="None" banditMerciless="None" className="Marauder" ascendClassName="Juggernaut" mainSocketGroup="4" pantheonMinorGod="None" pantheonMajorGod="None" viewMode="CALCS" banditCruel="None">
+		<PlayerStat stat="AverageDamage" value="598354.22433403"/>
+		<PlayerStat stat="Speed" value="1.548"/>
+		<PlayerStat stat="Speed" value="1.548"/>
+		<PlayerStat stat="Speed" value="1.548"/>
+		<PlayerStat stat="PreEffectiveCritChance" value="16.5"/>
+		<PlayerStat stat="CritChance" value="16.335"/>
+		<PlayerStat stat="CritMultiplier" value="3.28"/>
+		<PlayerStat stat="HitChance" value="99"/>
+		<PlayerStat stat="TotalDPS" value="926252.33926908"/>
+		<PlayerStat stat="TotalDot" value="0"/>
+		<PlayerStat stat="WithPoisonDPS" value="926252.33926908"/>
+		<PlayerStat stat="ImpaleDPS" value="643745.37579201"/>
+		<PlayerStat stat="WithImpaleDPS" value="1569997.7150611"/>
+		<PlayerStat stat="ImpaleDPS" value="643745.37579201"/>
+		<PlayerStat stat="WithImpaleDPS" value="1569997.7150611"/>
+		<PlayerStat stat="CombinedDPS" value="1569997.7150611"/>
+		<PlayerStat stat="CombinedAvg" value="926252.33926908"/>
+		<PlayerStat stat="AreaOfEffectRadius" value="31"/>
+		<PlayerStat stat="ManaCost" value="34"/>
+		<PlayerStat stat="Str" value="425"/>
+		<PlayerStat stat="ReqStr" value="191"/>
+		<PlayerStat stat="Dex" value="153"/>
+		<PlayerStat stat="ReqDex" value="75"/>
+		<PlayerStat stat="Int" value="137"/>
+		<PlayerStat stat="ReqInt" value="62"/>
+		<PlayerStat stat="Life" value="5160"/>
+		<PlayerStat stat="Spec:LifeInc" value="167"/>
+		<PlayerStat stat="LifeUnreserved" value="5160"/>
+		<PlayerStat stat="LifeUnreservedPercent" value="100"/>
+		<PlayerStat stat="LifeRegen" value="502.96"/>
+		<PlayerStat stat="LifeLeechGainRate" value="1032"/>
+		<PlayerStat stat="Mana" value="700"/>
+		<PlayerStat stat="Spec:ManaInc" value="0"/>
+		<PlayerStat stat="ManaUnreserved" value="210"/>
+		<PlayerStat stat="ManaUnreservedPercent" value="30"/>
+		<PlayerStat stat="ManaRegen" value="17.4"/>
+		<PlayerStat stat="ManaLeechGainRate" value="107.2764"/>
+		<PlayerStat stat="TotalDegen" value="31.62307473"/>
+		<PlayerStat stat="NetLifeRegen" value="471.33692527"/>
+		<PlayerStat stat="NetManaRegen" value="17.4"/>
+		<PlayerStat stat="EnergyShield" value="66"/>
+		<PlayerStat stat="Spec:EnergyShieldInc" value="0"/>
+		<PlayerStat stat="EnergyShieldRegen" value="0"/>
+		<PlayerStat stat="EnergyShieldLeechGainRate" value="0"/>
+		<PlayerStat stat="Evasion" value="698"/>
+		<PlayerStat stat="Spec:EvasionInc" value="24"/>
+		<PlayerStat stat="MeleeEvadeChance" value="0"/>
+		<PlayerStat stat="MeleeEvadeChance" value="0"/>
+		<PlayerStat stat="ProjectileEvadeChance" value="0"/>
+		<PlayerStat stat="Armour" value="22142"/>
+		<PlayerStat stat="Spec:ArmourInc" value="158"/>
+		<PlayerStat stat="PhysicalDamageReduction" value="90"/>
+		<PlayerStat stat="EffectiveMovementSpeedMod" value="2.22"/>
+		<PlayerStat stat="BlockChance" value="0"/>
+		<PlayerStat stat="SpellBlockChance" value="0"/>
+		<PlayerStat stat="AttackDodgeChance" value="10"/>
+		<PlayerStat stat="SpellDodgeChance" value="10"/>
+		<PlayerStat stat="FireResist" value="76"/>
+		<PlayerStat stat="FireResistOverCap" value="65.1"/>
+		<PlayerStat stat="ColdResist" value="75"/>
+		<PlayerStat stat="ColdResistOverCap" value="19.1"/>
+		<PlayerStat stat="LightningResist" value="75"/>
+		<PlayerStat stat="LightningResistOverCap" value="10.1"/>
+		<PlayerStat stat="ChaosResist" value="-60"/>
+		<PlayerStat stat="ChaosResistOverCap" value="0"/>
+		<PlayerStat stat="PowerCharges" value="0"/>
+		<PlayerStat stat="PowerChargesMax" value="3"/>
+		<PlayerStat stat="FrenzyCharges" value="3"/>
+		<PlayerStat stat="FrenzyChargesMax" value="3"/>
+		<PlayerStat stat="EnduranceCharges" value="6"/>
+		<PlayerStat stat="EnduranceChargesMax" value="6"/>
+		<PlayerStat stat="ActiveTotemLimit" value="1"/>
+	</Build>
+	<Import/>
+	<Calcs>
+		<Input name="misc_buffMode" string="EFFECTIVE"/>
+		<Input name="skill_number" number="4"/>
+		<Section collapsed="false" id="SkillSelect"/>
+		<Section collapsed="false" id="HitDamage"/>
+		<Section collapsed="nil" id="Warcries"/>
+		<Section collapsed="false" id="Dot"/>
+		<Section collapsed="false" id="Speed"/>
+		<Section collapsed="false" id="Crit"/>
+		<Section collapsed="false" id="Impale"/>
+		<Section collapsed="false" id="SkillTypeStats"/>
+		<Section collapsed="false" id="HitChance"/>
+		<Section collapsed="false" id="Bleed"/>
+		<Section collapsed="false" id="Poison"/>
+		<Section collapsed="false" id="Ignite"/>
+		<Section collapsed="false" id="Decay"/>
+		<Section collapsed="false" id="LeechGain"/>
+		<Section collapsed="false" id="EleAilments"/>
+		<Section collapsed="false" id="MiscEffects"/>
+		<Section collapsed="false" id="Attributes"/>
+		<Section collapsed="false" id="Life"/>
+		<Section collapsed="false" id="Mana"/>
+		<Section collapsed="false" id="EnergyShield"/>
+		<Section collapsed="false" id="Armour"/>
+		<Section collapsed="false" id="Evasion"/>
+		<Section collapsed="false" id="Resist"/>
+		<Section collapsed="false" id="Block"/>
+		<Section collapsed="false" id="MiscDefences"/>
+		<Section collapsed="false" id="DamageTaken"/>
+	</Calcs>
+	<Skills sortGemsByDPSField="CombinedDPS" sortGemsByDPS="true" defaultGemQuality="nil" defaultGemLevel="nil" showSupportGemTypes="ALL">
+		<Skill mainActiveSkillCalcs="1" enabled="true" slot="Boots" mainActiveSkill="1">
+			<Gem enableGlobal2="true" quality="0" level="5" gemId="Metadata/Items/Gems/SkillGemBloodRage" skillId="BloodRage" enableGlobal1="true" enabled="true" nameSpec="Blood Rage"/>
+			<Gem enableGlobal2="true" quality="0" level="20" gemId="Metadata/Items/Gems/SkillGemMeleeTotem" skillId="TotemMelee" enableGlobal1="true" enabled="true" nameSpec="Ancestral Protector"/>
+			<Gem enableGlobal2="true" quality="0" level="20" gemId="Metadata/Items/Gems/SupportGemSecondWind" skillId="SupportAdditionalCooldown" enableGlobal1="true" enabled="true" nameSpec="Second Wind"/>
+			<Gem enableGlobal2="true" quality="0" level="9" gemId="Metadata/Items/Gems/SkillGemDash" skillId="QuickDodge" enableGlobal1="true" enabled="true" nameSpec="Dash"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" enabled="true" slot="Gloves" mainActiveSkill="1">
+			<Gem enableGlobal2="true" quality="0" level="19" gemId="Metadata/Items/Gems/SkillGemPride" skillId="PhysicalDamageAura" skillPart="1" enableGlobal1="true" enabled="true" nameSpec="Pride"/>
+			<Gem enableGlobal2="true" quality="0" level="1" enableGlobal1="true" enabled="true" nameSpec="Searching Eye Jewel"/>
+			<Gem enableGlobal2="true" quality="0" level="1" enableGlobal1="true" enabled="true" nameSpec="Murderous Eye Jewel"/>
+			<Gem enableGlobal2="false" quality="0" level="20" gemId="Metadata/Items/Gems/SkillGemDreadBanner" skillId="PuresteelBanner" enableGlobal1="true" enabled="true" nameSpec="Dread Banner"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" enabled="true" slot="Weapon 1" mainActiveSkill="1">
+			<Gem enableGlobal2="true" quality="0" level="20" gemId="Metadata/Items/Gems/SkillGemEnduringCry" skillId="EnduringCry" enableGlobal1="true" enabled="true" nameSpec="Enduring Cry"/>
+			<Gem enableGlobal2="true" quality="0" level="19" gemId="Metadata/Items/Gems/SupportGemSecondWind" skillId="SupportAdditionalCooldown" enableGlobal1="true" enabled="true" nameSpec="Second Wind"/>
+			<Gem enableGlobal2="true" quality="0" level="20" gemId="Metadata/Items/Gems/SkillGemSeismicCry" skillId="SeismicCry" enableGlobal1="true" enabled="true" nameSpec="Seismic Cry"/>
+			<Gem enableGlobal2="true" quality="0" level="20" gemId="Metadata/Items/Gems/SkillGemIntimidatingCry" skillId="IntimidatingCry" enableGlobal1="true" enabled="true" nameSpec="Intimidating Cry"/>
+			<Gem enableGlobal2="true" skillMinionSkillCalcs="1" quality="0" level="20" gemId="Metadata/Items/Gems/SkillGemSummonRockGolem" skillId="SummonRockGolem" skillMinionSkill="1" enableGlobal1="true" enabled="true" nameSpec="Summon Stone Golem" skillMinion="SummonedStoneGolem"/>
+			<Gem enableGlobal2="true" quality="0" level="19" gemId="Metadata/Items/Gems/SkillGemSteelskin" skillId="QuickGuard" enableGlobal1="true" enabled="true" nameSpec="Steelskin"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" enabled="true" slot="Weapon 1" mainActiveSkill="1">
+			<Gem enableGlobal2="true" quality="0" level="20" gemId="Metadata/Items/Gems/SkillGemEarthshatter" skillId="SpikeSlam" skillPart="1" enableGlobal1="true" skillPartCalcs="1" enabled="true" nameSpec="Earthshatter" skillMinion="SummonedPhantasm"/>
+			<Gem enableGlobal2="true" quality="0" level="20" gemId="Metadata/Items/Gems/SupportGemFortify" skillId="SupportFortify" enableGlobal1="true" enabled="true" nameSpec="Fortify"/>
+			<Gem enableGlobal2="true" quality="0" level="20" gemId="Metadata/Items/Gems/SupportGemBrutality" skillId="SupportBrutality" enableGlobal1="true" enabled="true" nameSpec="Brutality"/>
+			<Gem enableGlobal2="true" quality="0" level="20" gemId="Metadata/Items/Gems/SupportGemFistOfWar" skillId="AncestralSlamSupport" enableGlobal1="true" enabled="true" nameSpec="Fist of War"/>
+			<Gem enableGlobal2="false" quality="0" level="20" gemId="Metadata/Items/Gems/SupportGemMeleePhysicalDamage" skillId="SupportMeleePhysicalDamage" enableGlobal1="true" enabled="true" nameSpec="Melee Physical Damage"/>
+			<Gem enableGlobal2="false" quality="0" level="20" gemId="Metadata/Items/Gems/SupportGemRuthless" skillId="SupportRuthless" enableGlobal1="true" enabled="true" nameSpec="Ruthless"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" enabled="true" slot="Helmet" mainActiveSkill="1">
+			<Gem enableGlobal2="true" quality="0" level="5" gemId="Metadata/Items/Gems/SkillGemBloodAndSand" skillId="BloodSandStance" enableGlobal1="true" enabled="true" nameSpec="Blood and Sand"/>
+			<Gem enableGlobal2="true" quality="0" level="17" gemId="Metadata/Items/Gems/SkillGemImmortalCall" skillId="ImmortalCall" enableGlobal1="true" enabled="true" nameSpec="Immortal Call"/>
+			<Gem enableGlobal2="true" quality="0" level="1" gemId="Metadata/Items/Gems/SkillGemEnfeeble" skillId="Enfeeble" enableGlobal1="true" enabled="true" nameSpec="Enfeeble"/>
+			<Gem enableGlobal2="true" quality="0" level="17" gemId="Metadata/Items/Gems/SupportGemCastOnDamageTaken" skillId="SupportCastOnDamageTaken" enableGlobal1="true" enabled="true" nameSpec="Cast when Damage Taken"/>
+		</Skill>
+	</Skills>
+	<Tree activeSpec="2">
+		<Spec ascendClassId="1" nodes="43374,1325,31471,14001,5197,63282,49178,14606,15073,32115,19939,64587,55676,13714,6289,37326,46578,47175,65167,50904,49153,61198,27301,64816,30691,33582,50858,51998,33287,44297,14056,15451,17765,36200,15868,34400,39023,31257,61636,6741,55485,48438,58004,864,37501,20551,36047,24383,34191,61388,3644,20966,2454,28475,5152,15438,12795,63048,16703,11792,40645,29933,40841,59833,30380,24858,34973,5233,48807,56001,8426,29034,18302,47426,22627,1308,63723,65034,37647,63027,5819,24914,34009,53118,24865,56370,49412,63417,34666,43412,48109,1734,31080,57266,9194,1340,59928,18552,32739,30547,53816,41706,25933,15163,58449,27140,38023,35436,4833,30733,48287,224,61602,38777,34031,50515,60529,14930,42583,31628,38664,53987,58831,62021,476,22703,56355" treeVersion="3_11" classId="1">
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABAEBAKluBS167zaxFE33MsAaOQ464X1zTeP8S9l8NZIYkZHOtfL-j8bYwAHvDmql_TB344MuxqrLHoIHrQk26DxbjWg9_IZgmG96GfDEGlXYvb024pQDYJJ9UEeMz18_hY_vzA48UeYJlm87FCA8TjH79khBPy4QnsV07Z-J6bl2rGEaiJ0Ucb6n2sEg6nFqR365QlhjBRz46_4Kkw_2Mxa7YVKE2c9-YSHcMsEE97mHaqmUu-0Gxnlo37Ij6gU86hhIeH_jd1PSOKLqZU07O-RRagSUh4psEuF4DbyfAODwopd5hO_FU-xxOlKmV3uMlwjS4-XP8kUB3Fiv3CM=
+			</URL>
+			<Sockets>
+				<Socket nodeId="16218" itemId="0"/>
+				<Socket nodeId="11150" itemId="0"/>
+				<Socket nodeId="61834" itemId="0"/>
+				<Socket nodeId="64583" itemId="0"/>
+				<Socket nodeId="51198" itemId="0"/>
+				<Socket nodeId="10532" itemId="17"/>
+				<Socket nodeId="2311" itemId="0"/>
+				<Socket nodeId="9408" itemId="0"/>
+				<Socket nodeId="36634" itemId="0"/>
+				<Socket nodeId="61305" itemId="0"/>
+				<Socket nodeId="21984" itemId="0"/>
+				<Socket nodeId="2491" itemId="16"/>
+				<Socket nodeId="33753" itemId="0"/>
+				<Socket nodeId="60735" itemId="0"/>
+				<Socket nodeId="6230" itemId="0"/>
+				<Socket nodeId="55190" itemId="0"/>
+				<Socket nodeId="31683" itemId="0"/>
+				<Socket nodeId="18436" itemId="0"/>
+				<Socket nodeId="13170" itemId="0"/>
+				<Socket nodeId="33631" itemId="0"/>
+				<Socket nodeId="46519" itemId="15"/>
+				<Socket nodeId="40400" itemId="0"/>
+				<Socket nodeId="26725" itemId="0"/>
+				<Socket nodeId="3109" itemId="0"/>
+				<Socket nodeId="23756" itemId="0"/>
+				<Socket nodeId="46393" itemId="0"/>
+				<Socket nodeId="7960" itemId="0"/>
+				<Socket nodeId="59585" itemId="0"/>
+				<Socket nodeId="32763" itemId="0"/>
+				<Socket nodeId="41876" itemId="0"/>
+				<Socket nodeId="28475" itemId="18"/>
+				<Socket nodeId="24970" itemId="0"/>
+				<Socket nodeId="26196" itemId="0"/>
+				<Socket nodeId="49080" itemId="0"/>
+				<Socket nodeId="61288" itemId="0"/>
+				<Socket nodeId="48679" itemId="0"/>
+				<Socket nodeId="33989" itemId="0"/>
+				<Socket nodeId="46882" itemId="0"/>
+				<Socket nodeId="17219" itemId="0"/>
+				<Socket nodeId="23984" itemId="0"/>
+				<Socket nodeId="41263" itemId="0"/>
+				<Socket nodeId="44169" itemId="0"/>
+				<Socket nodeId="22748" itemId="0"/>
+				<Socket nodeId="54127" itemId="0"/>
+				<Socket nodeId="61666" itemId="0"/>
+				<Socket nodeId="61419" itemId="0"/>
+				<Socket nodeId="29712" itemId="0"/>
+				<Socket nodeId="49684" itemId="0"/>
+				<Socket nodeId="48768" itemId="0"/>
+				<Socket nodeId="12161" itemId="0"/>
+				<Socket nodeId="22994" itemId="0"/>
+				<Socket nodeId="12613" itemId="0"/>
+				<Socket nodeId="9797" itemId="0"/>
+				<Socket nodeId="14993" itemId="0"/>
+				<Socket nodeId="36931" itemId="0"/>
+				<Socket nodeId="6910" itemId="0"/>
+				<Socket nodeId="34483" itemId="0"/>
+			</Sockets>
+		</Spec>
+		<Spec title="117 Final. Build" ascendClassId="1" nodes="56355,14606,476,14001,5197,15073,49178,58831,48438,38664,31628,64587,42583,14930,6289,37326,46578,47175,60529,50515,49153,34031,65167,64816,38777,44297,50858,51998,55485,48287,13714,15451,4833,36200,15868,34400,39023,31257,35436,6741,38023,33287,27140,58449,37501,43374,36047,24383,25933,61388,24858,20966,2454,53816,5152,15438,12795,63048,30547,11792,32739,29933,47426,59928,34191,3644,34973,40645,48807,56001,8426,29034,18302,40841,22627,1308,1340,65034,37647,59833,5819,34009,63723,53118,57266,31080,1734,63417,43412,34666,48109,49412,56370,24865,9194,24914,63027,18552,5233,16703,28475,41706,30380,15163,864,20551,27301,58004,17765,30733,14056,224,61602,50904,61636,61198,1325,33582,55676,19939,32115,53987,63282,62021,30691,22703,31471" treeVersion="3_11" classId="1">
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABAEBANwjOQ4B3DaxFE064cAa5c-9NpcIe4z8S6ZXOlIYkZHOtfLsccVTwAGE7_6P_TCXea0JxqrLHti9vJ81kjxbEuGNaD38hmCYb3oZimwaVZSHggdqBORRkn2pbozPXz9lTe_MYRpR5gmW0jgUIDxOMfv2SHdTLhB_43TtuULqGIWPDjyInZ7FvqfawSDqcWpHfp-JWGMFHAU8_gqTD-m5FruE2fjrz37fsnloBsb3uamUh2q77cEE3DJhISPqYVL2M0h4FHFBP287oup2rDs7A2BQR2ql4pR4DTboAODwosbY8MTvDgUtgy7ZfE3jfXPS4_cy8kV341iveu8=
+			</URL>
+			<Sockets>
+				<Socket nodeId="16218" itemId="0"/>
+				<Socket nodeId="11150" itemId="0"/>
+				<Socket nodeId="61834" itemId="0"/>
+				<Socket nodeId="64583" itemId="0"/>
+				<Socket nodeId="51198" itemId="0"/>
+				<Socket nodeId="10532" itemId="17"/>
+				<Socket nodeId="2311" itemId="0"/>
+				<Socket nodeId="9408" itemId="0"/>
+				<Socket nodeId="36634" itemId="0"/>
+				<Socket nodeId="61305" itemId="0"/>
+				<Socket nodeId="21984" itemId="0"/>
+				<Socket nodeId="26725" itemId="0"/>
+				<Socket nodeId="33753" itemId="0"/>
+				<Socket nodeId="6230" itemId="0"/>
+				<Socket nodeId="34483" itemId="0"/>
+				<Socket nodeId="55190" itemId="0"/>
+				<Socket nodeId="2491" itemId="16"/>
+				<Socket nodeId="23756" itemId="0"/>
+				<Socket nodeId="14993" itemId="0"/>
+				<Socket nodeId="9797" itemId="0"/>
+				<Socket nodeId="46519" itemId="15"/>
+				<Socket nodeId="40400" itemId="0"/>
+				<Socket nodeId="12613" itemId="0"/>
+				<Socket nodeId="3109" itemId="0"/>
+				<Socket nodeId="22994" itemId="0"/>
+				<Socket nodeId="46393" itemId="0"/>
+				<Socket nodeId="7960" itemId="0"/>
+				<Socket nodeId="59585" itemId="0"/>
+				<Socket nodeId="32763" itemId="0"/>
+				<Socket nodeId="12161" itemId="0"/>
+				<Socket nodeId="28475" itemId="18"/>
+				<Socket nodeId="60735" itemId="0"/>
+				<Socket nodeId="26196" itemId="0"/>
+				<Socket nodeId="61288" itemId="0"/>
+				<Socket nodeId="49080" itemId="0"/>
+				<Socket nodeId="29712" itemId="0"/>
+				<Socket nodeId="33989" itemId="0"/>
+				<Socket nodeId="61419" itemId="0"/>
+				<Socket nodeId="17219" itemId="0"/>
+				<Socket nodeId="46882" itemId="0"/>
+				<Socket nodeId="61666" itemId="0"/>
+				<Socket nodeId="44169" itemId="0"/>
+				<Socket nodeId="41263" itemId="0"/>
+				<Socket nodeId="54127" itemId="0"/>
+				<Socket nodeId="22748" itemId="0"/>
+				<Socket nodeId="23984" itemId="0"/>
+				<Socket nodeId="48679" itemId="0"/>
+				<Socket nodeId="49684" itemId="0"/>
+				<Socket nodeId="48768" itemId="0"/>
+				<Socket nodeId="41876" itemId="0"/>
+				<Socket nodeId="18436" itemId="0"/>
+				<Socket nodeId="33631" itemId="0"/>
+				<Socket nodeId="13170" itemId="0"/>
+				<Socket nodeId="31683" itemId="0"/>
+				<Socket nodeId="36931" itemId="0"/>
+				<Socket nodeId="6910" itemId="0"/>
+				<Socket nodeId="24970" itemId="0"/>
+			</Sockets>
+		</Spec>
+		<Spec title="1st Lab - 39 Points" ascendClassId="1" nodes="48807,49178,29034,18302,22627,43412,14606,47175,34009,49153,27301,64816,50858,1734,31080,15451,30691,15868,35436,28475,58449,48438,61198,50904,17765,30733,36047,24383,61602,8426,49412,34666,2454,43374,5152,15438,27140,63048,38777,31628,25933,20551,476" treeVersion="3_11" classId="1">
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABAEBAL6nwBpxakd-WGOplDkOhNnAAWql_TDGqgbGeWg8W3fjPfyKbG875FG9Nu8Oxth4DYzPXz_woiDqwQSHagmWqW4UIDxOagT2SJd5e4xlTVBHAdw=
+			</URL>
+			<Sockets>
+				<Socket nodeId="16218" itemId="0"/>
+				<Socket nodeId="11150" itemId="0"/>
+				<Socket nodeId="61834" itemId="0"/>
+				<Socket nodeId="64583" itemId="0"/>
+				<Socket nodeId="51198" itemId="0"/>
+				<Socket nodeId="10532" itemId="17"/>
+				<Socket nodeId="2311" itemId="0"/>
+				<Socket nodeId="9408" itemId="0"/>
+				<Socket nodeId="36634" itemId="0"/>
+				<Socket nodeId="34483" itemId="0"/>
+				<Socket nodeId="21984" itemId="0"/>
+				<Socket nodeId="26725" itemId="0"/>
+				<Socket nodeId="33753" itemId="0"/>
+				<Socket nodeId="60735" itemId="0"/>
+				<Socket nodeId="24970" itemId="0"/>
+				<Socket nodeId="55190" itemId="0"/>
+				<Socket nodeId="6230" itemId="0"/>
+				<Socket nodeId="22994" itemId="0"/>
+				<Socket nodeId="31683" itemId="0"/>
+				<Socket nodeId="13170" itemId="0"/>
+				<Socket nodeId="46519" itemId="15"/>
+				<Socket nodeId="40400" itemId="0"/>
+				<Socket nodeId="33631" itemId="0"/>
+				<Socket nodeId="3109" itemId="0"/>
+				<Socket nodeId="18436" itemId="0"/>
+				<Socket nodeId="46393" itemId="0"/>
+				<Socket nodeId="7960" itemId="0"/>
+				<Socket nodeId="59585" itemId="0"/>
+				<Socket nodeId="32763" itemId="0"/>
+				<Socket nodeId="41876" itemId="0"/>
+				<Socket nodeId="28475" itemId="18"/>
+				<Socket nodeId="61305" itemId="0"/>
+				<Socket nodeId="26196" itemId="0"/>
+				<Socket nodeId="49080" itemId="0"/>
+				<Socket nodeId="61288" itemId="0"/>
+				<Socket nodeId="48679" itemId="0"/>
+				<Socket nodeId="33989" itemId="0"/>
+				<Socket nodeId="23984" itemId="0"/>
+				<Socket nodeId="17219" itemId="0"/>
+				<Socket nodeId="46882" itemId="0"/>
+				<Socket nodeId="22748" itemId="0"/>
+				<Socket nodeId="61419" itemId="0"/>
+				<Socket nodeId="61666" itemId="0"/>
+				<Socket nodeId="54127" itemId="0"/>
+				<Socket nodeId="41263" itemId="0"/>
+				<Socket nodeId="44169" itemId="0"/>
+				<Socket nodeId="29712" itemId="0"/>
+				<Socket nodeId="49684" itemId="0"/>
+				<Socket nodeId="48768" itemId="0"/>
+				<Socket nodeId="12161" itemId="0"/>
+				<Socket nodeId="23756" itemId="0"/>
+				<Socket nodeId="9797" itemId="0"/>
+				<Socket nodeId="14993" itemId="0"/>
+				<Socket nodeId="2491" itemId="16"/>
+				<Socket nodeId="36931" itemId="0"/>
+				<Socket nodeId="6910" itemId="0"/>
+				<Socket nodeId="12613" itemId="0"/>
+			</Sockets>
+		</Spec>
+		<Spec title="2nd Lab - 65 Points" ascendClassId="1" nodes="55649,34130,49178,31961,37326,46578,47175,27140,27301,64816,50858,51998,15451,30691,15868,6741,48438,36047,24383,2454,5152,12795,34666,29933,30380,32739,48807,56001,18302,22627,43412,63027,63723,53118,48109,1734,31080,24865,34031,34973,38777,36200,28475,63048,53816,41706,25933,20551,58449,63282,14056,34009,17765,30733,61198,59928,61602,4833,60169,49412,43374,44429,50904,31628,1325,55485,49153,13714,14606,22703,476" treeVersion="3_11" classId="1">
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABAEBANlhhVLAGnzZkc618moEaqX9MMaqyx48W3fjPfwaVb02jM9fPwmWFCAx-4dqdO12rH_jvqfawUd-WGOplPYz-OvPfrvtBsZ5aGEhhO-InZd5jWhvO_ZI0jii6mVNUEfkUfcyNuiE2XgN7w7qGPCiEuHrCcEEqW6tjcbYe4wFLdi9wAE1kjkOWK8B3A==
+			</URL>
+			<Sockets>
+				<Socket nodeId="16218" itemId="0"/>
+				<Socket nodeId="11150" itemId="0"/>
+				<Socket nodeId="61834" itemId="0"/>
+				<Socket nodeId="64583" itemId="0"/>
+				<Socket nodeId="51198" itemId="0"/>
+				<Socket nodeId="10532" itemId="17"/>
+				<Socket nodeId="2311" itemId="0"/>
+				<Socket nodeId="9408" itemId="0"/>
+				<Socket nodeId="36634" itemId="0"/>
+				<Socket nodeId="61305" itemId="0"/>
+				<Socket nodeId="21984" itemId="0"/>
+				<Socket nodeId="26725" itemId="0"/>
+				<Socket nodeId="33753" itemId="0"/>
+				<Socket nodeId="60735" itemId="0"/>
+				<Socket nodeId="12613" itemId="0"/>
+				<Socket nodeId="55190" itemId="0"/>
+				<Socket nodeId="18436" itemId="0"/>
+				<Socket nodeId="6230" itemId="0"/>
+				<Socket nodeId="2491" itemId="16"/>
+				<Socket nodeId="14993" itemId="0"/>
+				<Socket nodeId="46519" itemId="15"/>
+				<Socket nodeId="33631" itemId="0"/>
+				<Socket nodeId="9797" itemId="0"/>
+				<Socket nodeId="3109" itemId="0"/>
+				<Socket nodeId="23756" itemId="0"/>
+				<Socket nodeId="46393" itemId="0"/>
+				<Socket nodeId="7960" itemId="0"/>
+				<Socket nodeId="59585" itemId="0"/>
+				<Socket nodeId="32763" itemId="0"/>
+				<Socket nodeId="12161" itemId="0"/>
+				<Socket nodeId="28475" itemId="18"/>
+				<Socket nodeId="24970" itemId="0"/>
+				<Socket nodeId="26196" itemId="0"/>
+				<Socket nodeId="61288" itemId="0"/>
+				<Socket nodeId="49080" itemId="0"/>
+				<Socket nodeId="29712" itemId="0"/>
+				<Socket nodeId="33989" itemId="0"/>
+				<Socket nodeId="44169" itemId="0"/>
+				<Socket nodeId="17219" itemId="0"/>
+				<Socket nodeId="23984" itemId="0"/>
+				<Socket nodeId="41263" itemId="0"/>
+				<Socket nodeId="61419" itemId="0"/>
+				<Socket nodeId="22748" itemId="0"/>
+				<Socket nodeId="54127" itemId="0"/>
+				<Socket nodeId="61666" itemId="0"/>
+				<Socket nodeId="46882" itemId="0"/>
+				<Socket nodeId="48679" itemId="0"/>
+				<Socket nodeId="49684" itemId="0"/>
+				<Socket nodeId="48768" itemId="0"/>
+				<Socket nodeId="41876" itemId="0"/>
+				<Socket nodeId="22994" itemId="0"/>
+				<Socket nodeId="40400" itemId="0"/>
+				<Socket nodeId="13170" itemId="0"/>
+				<Socket nodeId="31683" itemId="0"/>
+				<Socket nodeId="36931" itemId="0"/>
+				<Socket nodeId="6910" itemId="0"/>
+				<Socket nodeId="34483" itemId="0"/>
+			</Sockets>
+		</Spec>
+		<Spec title="3rd Lab - 89 Points" ascendClassId="1" nodes="55649,14001,34130,49178,31961,37326,46578,47175,13714,27301,64816,38777,51998,15451,36200,15868,34400,6741,48438,36047,24383,50515,20966,2454,5152,476,12795,34666,32739,58004,43374,20551,63048,14606,30380,50858,34973,40645,48807,56001,31628,42583,18302,31471,22627,1308,30691,65034,49153,63027,5819,38023,34009,1340,63282,29933,34031,56370,4833,63723,48109,1734,63417,57266,59928,53118,30547,18552,53816,16703,28475,41706,43412,15163,58449,49412,24865,24914,17765,30733,31080,224,61602,15073,60169,27140,55485,44429,50904,19939,61198,1325,65167,62021,14056,22703,25933" treeVersion="3_11" classId="1">
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABAEBANlhNrGFUsAafNmRzrXyNZJqpf0wl3nLHjxbjWg9_IZgGlW9NozPXz_FU1HmCZYUIAHcMfuHan_j4pSpblBH9kg5DnasxqqInZ7FvqfawXuMpldHfnrvWGMFHHfj_grAAfYzFruUh4TZBTz3MnTthO_cMhLh-Ou77QbG97nfsuoYz353U0h40jhBP287ouqplDs75FHBBGEhYVJ4DXloAODwojrh6wlqBNi9rY3G2E3j7w4FLf6P8kU26FivZU0=
+			</URL>
+			<Sockets>
+				<Socket nodeId="16218" itemId="0"/>
+				<Socket nodeId="11150" itemId="0"/>
+				<Socket nodeId="61834" itemId="0"/>
+				<Socket nodeId="64583" itemId="0"/>
+				<Socket nodeId="51198" itemId="0"/>
+				<Socket nodeId="10532" itemId="17"/>
+				<Socket nodeId="2311" itemId="0"/>
+				<Socket nodeId="9408" itemId="0"/>
+				<Socket nodeId="36634" itemId="0"/>
+				<Socket nodeId="61305" itemId="0"/>
+				<Socket nodeId="12613" itemId="0"/>
+				<Socket nodeId="26725" itemId="0"/>
+				<Socket nodeId="33753" itemId="0"/>
+				<Socket nodeId="60735" itemId="0"/>
+				<Socket nodeId="34483" itemId="0"/>
+				<Socket nodeId="55190" itemId="0"/>
+				<Socket nodeId="9797" itemId="0"/>
+				<Socket nodeId="23756" itemId="0"/>
+				<Socket nodeId="31683" itemId="0"/>
+				<Socket nodeId="13170" itemId="0"/>
+				<Socket nodeId="46519" itemId="15"/>
+				<Socket nodeId="33631" itemId="0"/>
+				<Socket nodeId="40400" itemId="0"/>
+				<Socket nodeId="3109" itemId="0"/>
+				<Socket nodeId="22994" itemId="0"/>
+				<Socket nodeId="46393" itemId="0"/>
+				<Socket nodeId="7960" itemId="0"/>
+				<Socket nodeId="59585" itemId="0"/>
+				<Socket nodeId="32763" itemId="0"/>
+				<Socket nodeId="41876" itemId="0"/>
+				<Socket nodeId="28475" itemId="18"/>
+				<Socket nodeId="21984" itemId="0"/>
+				<Socket nodeId="26196" itemId="0"/>
+				<Socket nodeId="49080" itemId="0"/>
+				<Socket nodeId="61288" itemId="0"/>
+				<Socket nodeId="48679" itemId="0"/>
+				<Socket nodeId="33989" itemId="0"/>
+				<Socket nodeId="46882" itemId="0"/>
+				<Socket nodeId="17219" itemId="0"/>
+				<Socket nodeId="23984" itemId="0"/>
+				<Socket nodeId="61666" itemId="0"/>
+				<Socket nodeId="44169" itemId="0"/>
+				<Socket nodeId="41263" itemId="0"/>
+				<Socket nodeId="54127" itemId="0"/>
+				<Socket nodeId="22748" itemId="0"/>
+				<Socket nodeId="61419" itemId="0"/>
+				<Socket nodeId="29712" itemId="0"/>
+				<Socket nodeId="49684" itemId="0"/>
+				<Socket nodeId="48768" itemId="0"/>
+				<Socket nodeId="12161" itemId="0"/>
+				<Socket nodeId="6230" itemId="0"/>
+				<Socket nodeId="14993" itemId="0"/>
+				<Socket nodeId="2491" itemId="16"/>
+				<Socket nodeId="18436" itemId="0"/>
+				<Socket nodeId="36931" itemId="0"/>
+				<Socket nodeId="6910" itemId="0"/>
+				<Socket nodeId="24970" itemId="0"/>
+			</Sockets>
+		</Spec>
+		<Spec title="Uber Lab - 108 Points" ascendClassId="1" nodes="14001,5197,49178,64587,43374,14606,37326,46578,47175,15868,56355,49153,14930,27301,64816,36200,1325,50858,51998,38664,31628,42583,15451,38777,15073,24914,34400,39023,31257,44297,6741,33287,48438,34031,61198,37501,30691,36047,24383,48287,50515,27140,20966,2454,4833,5152,15438,12795,63048,55485,11792,65167,29933,38023,25933,30380,3644,34973,5233,48807,56001,8426,29034,18302,47426,22627,1308,1340,65034,37647,63027,5819,476,34009,53118,34666,53816,30547,32739,1734,63723,48109,49412,56370,24865,59928,57266,31080,18552,43412,16703,28475,41706,63417,15163,58449,20551,63282,58004,17765,30733,14056,224,61602,50904,13714,61636,6289,40645,55676,19939,32115,53987,35436,62021,58831,22703,31471" treeVersion="3_11" classId="1">
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABAEBADaxFE3AGvxLqW45DpHOtfI9_NwjwAE6Umql_TCNaAUtxqrLHpcIe4ymVzxbl3k64WFShmCYb3oZrQkaVYIHvTaE7-8Okn1344zPXz-8n8VTagRR5gmWEuEUIDxOMfv2SNi9LhD-j3TtlIdlTXasDjyInRRxvqfawSDqcWpHfrlCWGMFHAU8_gqTD_YzFrsB3ITZz36HatI4d1N_4wbG-Ou77cEE3DJhIeoY37J5aEh4qZRBP287our3uTs75FFQR_cy4pR4DTboAODwosbYNZLwxBiRnsXZfE3jfXPS44ps8kXlz1iveu8=
+			</URL>
+			<Sockets>
+				<Socket nodeId="16218" itemId="0"/>
+				<Socket nodeId="11150" itemId="0"/>
+				<Socket nodeId="61834" itemId="0"/>
+				<Socket nodeId="64583" itemId="0"/>
+				<Socket nodeId="51198" itemId="0"/>
+				<Socket nodeId="10532" itemId="17"/>
+				<Socket nodeId="2311" itemId="0"/>
+				<Socket nodeId="9408" itemId="0"/>
+				<Socket nodeId="36634" itemId="0"/>
+				<Socket nodeId="34483" itemId="0"/>
+				<Socket nodeId="21984" itemId="0"/>
+				<Socket nodeId="26725" itemId="0"/>
+				<Socket nodeId="33753" itemId="0"/>
+				<Socket nodeId="60735" itemId="0"/>
+				<Socket nodeId="24970" itemId="0"/>
+				<Socket nodeId="55190" itemId="0"/>
+				<Socket nodeId="22994" itemId="0"/>
+				<Socket nodeId="9797" itemId="0"/>
+				<Socket nodeId="18436" itemId="0"/>
+				<Socket nodeId="2491" itemId="16"/>
+				<Socket nodeId="46519" itemId="15"/>
+				<Socket nodeId="40400" itemId="0"/>
+				<Socket nodeId="14993" itemId="0"/>
+				<Socket nodeId="3109" itemId="0"/>
+				<Socket nodeId="6230" itemId="0"/>
+				<Socket nodeId="46393" itemId="0"/>
+				<Socket nodeId="7960" itemId="0"/>
+				<Socket nodeId="59585" itemId="0"/>
+				<Socket nodeId="32763" itemId="0"/>
+				<Socket nodeId="12161" itemId="0"/>
+				<Socket nodeId="28475" itemId="18"/>
+				<Socket nodeId="61305" itemId="0"/>
+				<Socket nodeId="26196" itemId="0"/>
+				<Socket nodeId="61288" itemId="0"/>
+				<Socket nodeId="49080" itemId="0"/>
+				<Socket nodeId="29712" itemId="0"/>
+				<Socket nodeId="33989" itemId="0"/>
+				<Socket nodeId="61419" itemId="0"/>
+				<Socket nodeId="17219" itemId="0"/>
+				<Socket nodeId="46882" itemId="0"/>
+				<Socket nodeId="22748" itemId="0"/>
+				<Socket nodeId="44169" itemId="0"/>
+				<Socket nodeId="61666" itemId="0"/>
+				<Socket nodeId="54127" itemId="0"/>
+				<Socket nodeId="41263" itemId="0"/>
+				<Socket nodeId="23984" itemId="0"/>
+				<Socket nodeId="48679" itemId="0"/>
+				<Socket nodeId="49684" itemId="0"/>
+				<Socket nodeId="48768" itemId="0"/>
+				<Socket nodeId="41876" itemId="0"/>
+				<Socket nodeId="23756" itemId="0"/>
+				<Socket nodeId="33631" itemId="0"/>
+				<Socket nodeId="13170" itemId="0"/>
+				<Socket nodeId="31683" itemId="0"/>
+				<Socket nodeId="36931" itemId="0"/>
+				<Socket nodeId="6910" itemId="0"/>
+				<Socket nodeId="12613" itemId="0"/>
+			</Sockets>
+		</Spec>
+	</Tree>
+	<Notes>
+		
+	</Notes>
+	<TreeView searchStr="" zoomY="-391.75365329218" showHeatMap="false" zoomLevel="4" showStatDifferences="true" zoomX="-65.803395061732"/>
+	<Items activeItemSet="1" useSecondWeaponSet="false">
+		<Item id="1">
+			Rarity: RARE
+Phoenix Span
+Two-Toned Boots (Armour/Energy Shield)
+Unique ID: 8788234a4203faa3df5831845eb770a350e8a7f644f13f04f23947598d0ad508
+Item Level: 73
+Quality: 20
+Sockets: G-R-G-G
+LevelReq: 70
+Implicits: 2
+{crafted}Adds 1 to 160 Lightning Damage if you haven&apos;t Killed Recently
++11% to Fire and Cold Resistances
++42 to Dexterity
++38 to Evasion Rating
++74 to maximum Life
++43% to Lightning Resistance
+25% increased Movement Speed
+{crafted}+13% to Fire and Cold Resistances
+		</Item>
+		<Item id="2">
+			Rarity: RARE
+Brood Girdle
+Stygian Vise
+Unique ID: 093ffa00fe48c777f9c977701aad4b9b1dee6a16d4a71d0e10f56ec42bb60b3f
+Item Level: 74
+Sockets: A
+LevelReq: 51
+Implicits: 1
+Has 1 Abyssal Socket
++213 to Armour
++91 to maximum Life
+Regenerate 5.8 Life per second
++35% to Cold Resistance
+{crafted}+34% to Fire Resistance
+		</Item>
+		<Item id="3">
+			Rarity: UNIQUE
+Tombfist
+Steelscale Gauntlets
+Unique ID: 87bfc7cb3341a3175acc785c473344f36b5974ff7a29d0d7d69815af2b106296
+Item Level: 75
+Quality: 20
+Sockets: R-R A A
+LevelReq: 36
+Implicits: 0
+Has 2 Abyssal Sockets
+4% increased maximum Life
+With a Murderous Eye Jewel Socketed, Intimidate Enemies for 4 seconds on Hit with Attacks
+With a Searching Eye Jewel Socketed, Maim Enemies for 4 seconds on Hit with Attacks
+		</Item>
+		<Item id="4">
+			Rarity: RARE
+Rage Bane
+Colossus Mallet
+Unique ID: ba1b66e4b97e5bd46cb3bfabad39938cb5bf8e476bb026e84bb8b0d48c6eaaba
+Item Level: 77
+Quality: 20
+Sockets: R-G-R-R-R-R
+LevelReq: 70
+Implicits: 1
+30% increased Area Damage
+169% increased Physical Damage
+21% increased Attack Speed
++35% to Lightning Resistance
+30% increased Elemental Damage with Attack Skills
+{crafted}Adds 23 to 42 Physical Damage
+		</Item>
+		<Item id="5">
+			Rarity: RARE
+Phoenix Coil
+Coral Ring
+Unique ID: 82ae9daa7bd7caa4ac013488623e14e73ddaf819938dd8868d7d1d08312400ed
+Item Level: 73
+LevelReq: 48
+Implicits: 1
++30 to maximum Life
+Adds 9 to 14 Physical Damage to Attacks
++55 to maximum Life
++51 to maximum Mana
++40% to Cold Resistance
+{crafted}+23% to Fire Resistance
+		</Item>
+		<Item id="6">
+			Rarity: RARE
+Morbid Veil
+Glorious Plate
+Unique ID: 6342522bfbb1eac6a4c8e025dc5ce1fe2195096b1238bdb7c4d1142eb5e649b1
+Item Level: 75
+Quality: 20
+Sockets: R-R-R-R-R-R
+LevelReq: 70
+Implicits: 0
++400 to Armour
++45 to maximum Life
++7% to Fire Resistance
++40% to Lightning Resistance
+{crafted}62% increased Armour
+		</Item>
+		<Item id="7">
+			Rarity: RARE
+Oblivion Knuckle
+Steel Ring
+Unique ID: 39259ab86e33343e0035792cd3d2808c3fd01bebe21236b6912d96cd30b7c034
+Item Level: 75
+LevelReq: 80
+Implicits: 1
+Adds 4 to 14 Physical Damage to Attacks
++32 to Intelligence
+Adds 7 to 12 Physical Damage to Attacks
+Adds 1 to 28 Lightning Damage to Attacks
++76 to maximum Life
+42% increased Mana Regeneration Rate
++6% to Lightning Resistance
+		</Item>
+		<Item id="8">
+			Rarity: RARE
+Agony Star
+Eternal Burgonet
+Unique ID: cce58a8e29ed33d55fc2cf89334e129b2a9bfe6a1278284561224b9d15beb067
+Item Level: 80
+Quality: 20
+Sockets: R-R-B-R
+LevelReq: 69
+Implicits: 0
++1 to Level of Socketed Minion Gems
++92 to Accuracy Rating
+71% increased Armour
++98 to maximum Life
++45% to Cold Resistance
++29% to Lightning Resistance
+		</Item>
+		<Item id="9">
+			Rarity: RARE
+Brimstone Heart
+Agate Amulet
+Unique ID: 419d23ae0b9f66736aefe089bdc7d04233c123a38dc48c0f5aea25d2d81efb33
+Item Level: 70
+LevelReq: 51
+Implicits: 1
++22 to Strength and Intelligence
++16 to all Attributes
++14 to Strength
+Adds 12 to 20 Physical Damage to Attacks
++23 to maximum Energy Shield
++39% to Fire Resistance
+{crafted}+38 to maximum Life
+		</Item>
+		<Item id="10">
+			Rarity: UNIQUE
+Lion&apos;s Roar
+Granite Flask
+Unique ID: 5d7664120861f557f2fa9fc6756652ca9237ed52a7d3e6bc7d96f622b4842280
+Item Level: 75
+Quality: 10
+LevelReq: 27
+Implicits: 0
+Adds Knockback to Melee Attacks during Flask effect
+Knocks Back Enemies in an Area when you use a Flask
+75% chance to cause Enemies to Flee on use
+24% more Melee Physical Damage during effect
+		</Item>
+		<Item id="11">
+			Rarity: MAGIC
+Bubbling Divine Life Flask of Staunching
+Unique ID: b549f05ea1f3b9ab512df9b3559b52cc8a8a3034c74d6e4a764257f2d358d0e0
+Item Level: 72
+Quality: 19
+LevelReq: 60
+Implicits: 0
+50% reduced Amount Recovered
+135% increased Recovery rate
+50% of Recovery applied Instantly
+Immunity to Bleeding during Flask effect
+Removes Bleeding on use
+		</Item>
+		<Item id="12">
+			Rarity: MAGIC
+Perpetual Quicksilver Flask of Adrenaline
+Unique ID: f58b15185e1994c12a3f650e507f03317a69f14aaa5d315a13341a970ec839b2
+Item Level: 5
+Quality: 16
+LevelReq: 4
+Implicits: 0
+27% increased Charge Recovery
+28% increased Movement Speed during Flask effect
+		</Item>
+		<Item id="13">
+			Rarity: MAGIC
+Chemist&apos;s Quartz Flask of Warding
+Unique ID: d6976e4d928e7528b463356ba0bc58e44b2d55a94f8b3a4b94538d1b852330a5
+Item Level: 53
+Quality: 0
+LevelReq: 27
+Implicits: 0
+21% reduced Charges used
+Immune to Curses during Flask effect
+Removes Curses on use
+		</Item>
+		<Item id="14">
+			Rarity: MAGIC
+Experimenter&apos;s Quicksilver Flask of Fending
+Unique ID: b00a089af57c314e3622dde107575c79401d0d469ed45e8eece323fd01bbe86c
+Item Level: 40
+Quality: 0
+LevelReq: 16
+Implicits: 0
+Adds Knockback to Melee Attacks during Flask effect
+39% increased Duration
+		</Item>
+		<Item id="15">
+			Rarity: RARE
+Bramble Glisten
+Small Cluster Jewel
+Unique ID: 54052ab5307ba30e2713d6a0307010bd2338084a8311e05b5aebe44110b5dbc9
+Item Level: 76
+LevelReq: 54
+Implicits: 2
+{crafted}Adds 3 Passive Skills
+{crafted}Added Small Passive Skills grant: 4% increased maximum Life
+Added Small Passive Skills also grant: +4% to Chaos Resistance
+Added Small Passive Skills also grant: +3% to Cold Resistance
+1 Added Passive Skill is Peace Amidst Chaos
+		</Item>
+		<Item id="16">
+			Rarity: RARE
+Honour Creed
+Large Cluster Jewel
+Unique ID: 2937c7f2b4ee20d3a98d31ba8ef052aefea5b98bdac90799f3817ea0fbdd4059
+Item Level: 78
+LevelReq: 60
+Implicits: 2
+{crafted}Adds 8 Passive Skills
+{crafted}Added Small Passive Skills grant: Staff Attacks deal 12% increased Damage with Hits and Ailments
+{crafted}Added Small Passive Skills grant: Mace or Sceptre Attacks deal 12% increased Damage with Hits and Ailments
+1 Added Passive Skill is Devastator
+1 Added Passive Skill is Fuel the Fight
+2 Added Passive Skills are Jewel Sockets
+		</Item>
+		<Item id="17">
+			Rarity: RARE
+Soul Stone
+Small Cluster Jewel
+Unique ID: 9c48845c4ca43e6c8b3535bd78e81db6cce13fc7f89d39a5adb04bec1a5eb2b8
+Item Level: 82
+LevelReq: 60
+Implicits: 2
+{crafted}Adds 2 Passive Skills
+{crafted}Added Small Passive Skills grant: 4% increased maximum Life
+Added Small Passive Skills also grant: +37 to Armour
+Added Small Passive Skills also grant: Regenerate 0.2% of Life per Second
+1 Added Passive Skill is Fettle
+		</Item>
+		<Item id="18">
+			Rarity: RARE
+Ghoul Star
+Viridian Jewel
+Unique ID: b7f0b4cf7657e33cc2375ae97c00589ca351381e0398c3ad13cade4f23439993
+Item Level: 55
+Implicits: 0
++8 to Strength and Dexterity
+15% increased Mine Damage
+0.4% of Physical Attack Damage Leeched as Mana
+		</Item>
+		<Item id="19">
+			Rarity: RARE
+Enthralling Spell
+Searching Eye Jewel
+Unique ID: 638ca58fdfa93182dcc2bba70e03b6846eef3b70b9d07935dc057ce0f519d7dd
+Item Level: 70
+Implicits: 0
++25 to maximum Life
++9% to all Elemental Resistances
+Adds 1 to 19 Lightning Damage to Wand Attacks
+2% additional Physical Damage Reduction if you weren&apos;t Damaged by a Hit Recently
+		</Item>
+		<Item id="20">
+			Rarity: RARE
+Whispering Leer
+Searching Eye Jewel
+Unique ID: d1f1bf724441c7e0b695ca5552a7267d7769759cf26e1bcea01e7c93287a6262
+Item Level: 74
+LevelReq: 32
+Implicits: 0
++64 to Armour
++28 to maximum Life
++11% to Fire and Lightning Resistances
+		</Item>
+		<Item id="21">
+			Rarity: RARE
+Ancient Sight
+Murderous Eye Jewel
+Unique ID: b30ed7bd5ef2b844314a83bcd96816d96c07787fe506d262454b8294aa55579d
+Item Level: 61
+LevelReq: 28
+Implicits: 0
++28 to maximum Life
++10% to Fire and Cold Resistances
+25% increased Evasion Rating while moving
+		</Item>
+		<Item variant="3" id="22">
+			Rarity: UNIQUE
+Abyssus
+Ezomyte Burgonet
+Variant: Pre 2.2.0
+Variant: Pre 3.0.0
+Variant: Current
+Selected Variant: 3
+Quality: 20
+Sockets: R-R-R-R
+LevelReq: 60
+Implicits: 0
+Adds 40 to 60 Physical Damage to Attacks
+{range:0.5}+(20-25) to all Attributes
+{variant:1}{range:0.5}+(100-150)% to Melee Critical Strike Multiplier
+{variant:2}{range:0.5}+(150-225)% to Melee Critical Strike Multiplier
+{variant:3}{range:0.5}+(100-125)% to Melee Critical Strike Multiplier
+{range:0.5}(100-120)% increased Armour
+{range:0}(40-50)% increased Physical Damage taken
+			<ModRange range="0.5" id="2"/>
+			<ModRange range="0.5" id="3"/>
+			<ModRange range="0.5" id="4"/>
+			<ModRange range="0.5" id="5"/>
+			<ModRange range="0.5" id="6"/>
+			<ModRange range="0" id="7"/>
+		</Item>
+		<Item id="23">
+			Rarity: RARE
+Horror Shatter
+Coronal Maul
+Item Level: 71
+Quality: 20
+Sockets: R R-R-B-R-R
+LevelReq: 69
+Implicits: 1
+20% increased Area of Effect
+Physical Damage: 311-482 (augmented)
+Critical Strike Chance: 6.35% (augmented)
+Attacks per Second: 1.36 (augmented)
+Weapon Range: 13
+Str: 220
+160% increased Physical Damage
+Adds 20 to 36 Physical Damage
+13% increased Attack Speed
++19 to Accuracy Rating
+{crafted}27% increased Critical Strike Chance
+Note: ~price 1 exalted
+		</Item>
+		<Item variant="3" id="24">
+			Rarity: UNIQUE
+Tidebreaker
+Imperial Maul
+Variant: Pre 3.5.0
+Variant: Pre 3.11.0
+Variant: Current
+Selected Variant: 3
+Quality: 20
+Sockets: R-R-R-R-R-R
+LevelReq: 65
+Implicits: 2
+{variant:1,2}30% increased Stun Duration on Enemies
+{variant:3}10% increased Strength
+Socketed Gems are Supported by Level 20 Endurance Charge on Melee Stun
+{variant:1}{range:0.5}Adds (60-70) to (300-350) Physical Damage
+{variant:2,3}{range:0.5}Adds (70-80) to (340-375) Physical Damage
++40 to Intelligence
+10% increased Physical Damage per Endurance Charge
+{range:0.5}(20-30)% reduced Enemy Stun Threshold with this Weapon
+			<ModRange range="0.5" id="4"/>
+			<ModRange range="0.5" id="5"/>
+			<ModRange range="0.5" id="8"/>
+		</Item>
+		<Item variant="4" id="25">
+			Rarity: UNIQUE
+Marohi Erqi
+Karui Maul
+League: Legion
+Variant: Pre 2.6.0
+Variant: Pre 3.7.0
+Variant: Pre 3.11.0
+Variant: Current
+Selected Variant: 4
+Quality: 20
+Sockets: R-R-R-R-R-R
+LevelReq: 57
+Implicits: 3
+{variant:1}20% increased Stun Duration on Enemies
+{variant:2,3}30% increased Stun Duration on Enemies
+{variant:4}45% increased Stun Duration on Enemies
+{variant:1,2}Socketed Gems are Supported by level 15 Increased Area of Effect
+{variant:3,4}Socketed Gems are Supported by level 15 Pulverise
+{variant:1,2}{range:0.5}(220-250)% increased Physical Damage
+{variant:3}{range:0.5}(230-260)% increased Physical Damage
+{variant:4}{range:0.5}(200-230)% increased Physical Damage
+{variant:1,2}Adds 10 to 20 Physical Damage
+{variant:3,4}Adds 30 to 40 Physical Damage
+10% reduced Attack Speed
+-100 to Accuracy Rating
+10% reduced Movement Speed
+{range:0.5}(40-50)% increased Stun Duration on Enemies
+			<ModRange range="0.5" id="6"/>
+			<ModRange range="0.5" id="7"/>
+			<ModRange range="0.5" id="8"/>
+			<ModRange range="0.5" id="14"/>
+		</Item>
+		<Item id="26">
+			Rarity: RARE
+Onslaught Star
+Terror Maul
+Item Level: 79
+Quality: 20
+Sockets: R-R
+LevelReq: 67
+Implicits: 1
+25% chance to double Stun Duration
+Physical Damage: 318-432 (augmented)
+Critical Strike Chance: 6.00%
+Attacks per Second: 1.44 (augmented)
+Weapon Range: 13
+Str: 212
++8 to Strength
+215% increased Physical Damage
+25% increased Attack Speed
+Gain 4% of Physical Damage as Extra Chaos Damage
++103 to Accuracy Rating
+Note: ~price 1 exalted
+		</Item>
+		<Item id="27">
+			Rarity: RARE
+Skull Mangler
+Karui Maul
+Item Level: 63
+Quality: 20
+Sockets: R
+LevelReq: 57
+Implicits: 1
+45% increased Stun Duration on Enemies
+Physical Damage: 363-576 (augmented)
+Critical Strike Chance: 5.95% (augmented)
+Attacks per Second: 1.25 (augmented)
+Weapon Range: 13
+Str: 182
+177% increased Physical Damage
+25% increased Attack Speed
+19% increased Critical Strike Chance
++31% to Cold Resistance
++61 to Accuracy Rating
+{crafted}Adds 19 to 40 Physical Damage
+Note: ~price 2 exalted
+		</Item>
+		<Slot name="Gloves" itemId="3"/>
+		<Slot active="true" name="Flask 3" itemId="13"/>
+		<Slot name="Belt" itemId="2"/>
+		<Slot active="true" name="Flask 4" itemId="12"/>
+		<Slot name="Gloves Abyssal Socket 1" itemId="20"/>
+		<Slot active="true" name="Flask 1" itemId="11"/>
+		<Slot name="Amulet" itemId="9"/>
+		<Slot name="Boots" itemId="1"/>
+		<Slot name="Belt Abyssal Socket 1" itemId="19"/>
+		<Slot active="true" name="Flask 2" itemId="10"/>
+		<Slot name="Helmet" itemId="22"/>
+		<Slot name="Body Armour" itemId="6"/>
+		<Slot name="Ring 2" itemId="7"/>
+		<Slot name="Gloves Abyssal Socket 2" itemId="21"/>
+		<Slot active="true" name="Flask 5" itemId="14"/>
+		<Slot name="Ring 1" itemId="5"/>
+		<Slot name="Weapon 1" itemId="25"/>
+		<ItemSet useSecondWeaponSet="false" id="1">
+			<Slot name="Gloves" itemId="3"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 2" itemId="0"/>
+			<Slot name="Belt Abyssal Socket 2" itemId="0"/>
+			<Slot active="true" name="Flask 3" itemId="13"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 1" itemId="0"/>
+			<Slot name="Helmet Abyssal Socket 1" itemId="0"/>
+			<Slot name="Helmet Abyssal Socket 2" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 1" itemId="0"/>
+			<Slot name="Belt" itemId="2"/>
+			<Slot name="Weapon 1 Abyssal Socket 2" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 2" itemId="0"/>
+			<Slot name="Boots Abyssal Socket 2" itemId="0"/>
+			<Slot active="true" name="Flask 4" itemId="12"/>
+			<Slot name="Gloves Abyssal Socket 1" itemId="20"/>
+			<Slot active="true" name="Flask 1" itemId="11"/>
+			<Slot name="Body Armour Abyssal Socket 2" itemId="0"/>
+			<Slot name="Amulet" itemId="9"/>
+			<Slot name="Boots" itemId="1"/>
+			<Slot name="Weapon 2 Abyssal Socket 1" itemId="0"/>
+			<Slot name="Boots Abyssal Socket 1" itemId="0"/>
+			<Slot name="Belt Abyssal Socket 1" itemId="19"/>
+			<Slot active="true" name="Flask 2" itemId="10"/>
+			<Slot name="Weapon 1Swap Abyssal Socket 2" itemId="0"/>
+			<Slot name="Weapon 1Swap Abyssal Socket 1" itemId="0"/>
+			<Slot name="Weapon 2" itemId="0"/>
+			<Slot name="Helmet" itemId="22"/>
+			<Slot name="Weapon 2 Swap" itemId="0"/>
+			<Slot name="Body Armour" itemId="6"/>
+			<Slot name="Weapon 1 Swap" itemId="0"/>
+			<Slot name="Ring 2" itemId="7"/>
+			<Slot name="Gloves Abyssal Socket 2" itemId="21"/>
+			<Slot name="Body Armour Abyssal Socket 1" itemId="0"/>
+			<Slot active="true" name="Flask 5" itemId="14"/>
+			<Slot name="Ring 1" itemId="5"/>
+			<Slot name="Weapon 1" itemId="25"/>
+		</ItemSet>
+	</Items>
+	<Config>
+		<Input name="conditionLeeching" boolean="true"/>
+		<Input name="conditionCritRecently" boolean="true"/>
+		<Input name="buffFortify" boolean="true"/>
+		<Input name="conditionHaveTotem" boolean="true"/>
+		<Input name="overrideFrenzyCharges" number="3"/>
+		<Input name="useFrenzyCharges" boolean="true"/>
+		<Input name="conditionEnemyChilled" boolean="true"/>
+		<Input name="useEnduranceCharges" boolean="true"/>
+		<Input name="buffOnslaught" boolean="true"/>
+		<Input name="conditionEnemyMaimed" boolean="true"/>
+		<Input name="conditionEnemyIntimidated" boolean="true"/>
+		<Input name="multiplierWarcryPower" number="0"/>
+		<Input name="brandAttachedToEnemy" boolean="true"/>
+		<Input name="conditionEnemyBleeding" boolean="true"/>
+		<Input name="enemyIsBoss" string="Shaper"/>
+		<Input name="conditionEnemyIgnited" boolean="true"/>
+		<Input name="overrideEnduranceCharges" number="6"/>
+	</Config>
+</PathOfBuilding>

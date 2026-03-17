@@ -1,0 +1,1161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding>
+	<Build level="90" targetVersion="3_0" banditNormal="None" bandit="None" banditMerciless="None" className="Witch" ascendClassName="Necromancer" mainSocketGroup="5" pantheonMinorGod="Shakari" pantheonMajorGod="Lunaris" viewMode="CALCS" banditCruel="None">
+		<Spectre id="Metadata/Monsters/Guardians/GuardianFire_BlueMaps"/>
+		<Spectre id="Metadata/Monsters/LeagueHeist/Robot/RobotClockworkGolemColdSpectre"/>
+		<PlayerStat stat="ActiveMinionLimit" value="3"/>
+		<PlayerStat stat="AverageHit" value="0"/>
+		<PlayerStat stat="AverageDamage" value="0"/>
+		<PlayerStat stat="Speed" value="2.2"/>
+		<PlayerStat stat="Speed" value="2.2"/>
+		<PlayerStat stat="Speed" value="2.2"/>
+		<PlayerStat stat="PreEffectiveCritChance" value="0"/>
+		<PlayerStat stat="CritChance" value="0"/>
+		<PlayerStat stat="CritMultiplier" value="1.71"/>
+		<PlayerStat stat="HitChance" value="100"/>
+		<PlayerStat stat="TotalDPS" value="0"/>
+		<PlayerStat stat="TotalDot" value="0"/>
+		<PlayerStat stat="WithPoisonDPS" value="0"/>
+		<PlayerStat stat="TotalDotDPS" value="0"/>
+		<PlayerStat stat="CombinedDPS" value="0"/>
+		<PlayerStat stat="CombinedAvg" value="0"/>
+		<PlayerStat stat="ManaCost" value="100"/>
+		<PlayerStat stat="Str" value="115"/>
+		<PlayerStat stat="ReqStr" value="95"/>
+		<PlayerStat stat="Dex" value="132"/>
+		<PlayerStat stat="ReqDex" value="130"/>
+		<PlayerStat stat="Int" value="383"/>
+		<PlayerStat stat="ReqInt" value="245"/>
+		<PlayerStat stat="Devotion" value="0"/>
+		<PlayerStat stat="Life" value="3202"/>
+		<PlayerStat stat="Spec:LifeInc" value="94"/>
+		<PlayerStat stat="LifeUnreserved" value="3202"/>
+		<PlayerStat stat="LifeUnreservedPercent" value="100"/>
+		<PlayerStat stat="LifeRegen" value="230.544"/>
+		<PlayerStat stat="LifeLeechGainRate" value="0"/>
+		<PlayerStat stat="Mana" value="1437"/>
+		<PlayerStat stat="Spec:ManaInc" value="64"/>
+		<PlayerStat stat="ManaUnreserved" value="-3465"/>
+		<PlayerStat stat="ManaUnreservedPercent" value="-241.12734864301"/>
+		<PlayerStat stat="ManaRegen" value="95"/>
+		<PlayerStat stat="ManaLeechGainRate" value="0"/>
+		<PlayerStat stat="EnergyShield" value="1370"/>
+		<PlayerStat stat="Spec:EnergyShieldInc" value="47"/>
+		<PlayerStat stat="EnergyShieldRegen" value="0"/>
+		<PlayerStat stat="EnergyShieldLeechGainRate" value="0"/>
+		<PlayerStat stat="Evasion" value="407"/>
+		<PlayerStat stat="Spec:EvasionInc" value="0"/>
+		<PlayerStat stat="MeleeEvadeChance" value="0"/>
+		<PlayerStat stat="MeleeEvadeChance" value="0"/>
+		<PlayerStat stat="ProjectileEvadeChance" value="0"/>
+		<PlayerStat stat="Armour" value="450"/>
+		<PlayerStat stat="Spec:ArmourInc" value="20"/>
+		<PlayerStat stat="PhysicalDamageReduction" value="14"/>
+		<PlayerStat stat="EffectiveMovementSpeedMod" value="1.2"/>
+		<PlayerStat stat="BlockChance" value="33"/>
+		<PlayerStat stat="SpellBlockChance" value="18"/>
+		<PlayerStat stat="AttackDodgeChance" value="0"/>
+		<PlayerStat stat="SpellDodgeChance" value="0"/>
+		<PlayerStat stat="FireResist" value="75"/>
+		<PlayerStat stat="FireResistOverCap" value="1"/>
+		<PlayerStat stat="ColdResist" value="75"/>
+		<PlayerStat stat="ColdResistOverCap" value="9"/>
+		<PlayerStat stat="LightningResist" value="75"/>
+		<PlayerStat stat="LightningResistOverCap" value="3"/>
+		<PlayerStat stat="ChaosResist" value="20"/>
+		<PlayerStat stat="ChaosResistOverCap" value="0"/>
+		<PlayerStat stat="PowerCharges" value="0"/>
+		<PlayerStat stat="PowerChargesMax" value="3"/>
+		<PlayerStat stat="FrenzyCharges" value="0"/>
+		<PlayerStat stat="FrenzyChargesMax" value="3"/>
+		<PlayerStat stat="EnduranceCharges" value="0"/>
+		<PlayerStat stat="EnduranceChargesMax" value="3"/>
+		<PlayerStat stat="ActiveMinionLimit" value="3"/>
+		<MinionStat stat="AverageDamage" value="90310.21027"/>
+		<MinionStat stat="Speed" value="2.45"/>
+		<MinionStat stat="TotalDPS" value="221260.0151615"/>
+		<MinionStat stat="TotalDot" value="0"/>
+		<MinionStat stat="WithPoisonDPS" value="221260.0151615"/>
+		<MinionStat stat="CombinedDPS" value="221260.0151615"/>
+		<MinionStat stat="Life" value="164990"/>
+		<MinionStat stat="LifeRegen" value="3299.8"/>
+		<MinionStat stat="LifeLeechGainRate" value="442.520030323"/>
+		<MinionStat stat="EnergyShield" value="16499"/>
+		<MinionStat stat="EnergyShieldRegen" value="0"/>
+		<MinionStat stat="EnergyShieldLeechGainRate" value="0"/>
+	</Build>
+	<Import lastAccountHash="ebaa9c165947faf183f0c638630986364912862e" lastRealm="PC" lastCharacterHash="0d62e550a856e842a30b1ac98469bccb2af714af"/>
+	<Calcs>
+		<Input name="showMinion" boolean="true"/>
+		<Input name="skill_number" number="5"/>
+		<Input name="misc_buffMode" string="EFFECTIVE"/>
+		<Section collapsed="false" id="SkillSelect"/>
+		<Section collapsed="false" id="HitDamage"/>
+		<Section collapsed="false" id="Warcries"/>
+		<Section collapsed="false" id="Dot"/>
+		<Section collapsed="false" id="Speed"/>
+		<Section collapsed="false" id="Crit"/>
+		<Section collapsed="false" id="Impale"/>
+		<Section collapsed="false" id="SkillTypeStats"/>
+		<Section collapsed="false" id="HitChance"/>
+		<Section collapsed="false" id="Bleed"/>
+		<Section collapsed="false" id="Poison"/>
+		<Section collapsed="false" id="Ignite"/>
+		<Section collapsed="false" id="Decay"/>
+		<Section collapsed="false" id="LeechGain"/>
+		<Section collapsed="false" id="EleAilments"/>
+		<Section collapsed="false" id="MiscEffects"/>
+		<Section collapsed="false" id="Attributes"/>
+		<Section collapsed="false" id="Life"/>
+		<Section collapsed="false" id="Mana"/>
+		<Section collapsed="false" id="EnergyShield"/>
+		<Section collapsed="false" id="Armour"/>
+		<Section collapsed="false" id="Evasion"/>
+		<Section collapsed="false" id="Resist"/>
+		<Section collapsed="false" id="Block"/>
+		<Section collapsed="false" id="MiscDefences"/>
+		<Section collapsed="false" id="DamageTaken"/>
+	</Calcs>
+	<Skills sortGemsByDPSField="CombinedDPS" sortGemsByDPS="true" defaultGemQuality="nil" defaultGemLevel="nil" showSupportGemTypes="ALL">
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Weapon 1" mainActiveSkill="1">
+			<Gem enableGlobal2="false" quality="0" level="12" enableGlobal1="true" skillId="Desecrate" gemId="Metadata/Items/Gems/SkillGemDesecrate" enabled="true" nameSpec="Desecrate"/>
+			<Gem enableGlobal2="false" quality="0" level="20" enableGlobal1="true" skillId="SupportCastOnDamageTaken" gemId="Metadata/Items/Gems/SupportGemCastOnDamageTaken" enabled="true" nameSpec="Cast when Damage Taken"/>
+			<Gem enableGlobal2="false" quality="0" level="20" enableGlobal1="true" skillId="BoneOffering" gemId="Metadata/Items/Gems/SkillGemBoneOffering" enabled="true" nameSpec="Bone Offering"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Helmet" mainActiveSkill="1">
+			<Gem enableGlobal2="false" skillMinionSkillCalcs="2" skillMinionCalcs="RaisedZombie" quality="20" level="19" enableGlobal1="true" skillId="RaiseZombie" skillMinionSkill="2" gemId="Metadata/Items/Gems/SkillGemRaiseZombie" enabled="true" nameSpec="Raise Zombie" skillMinion="RaisedZombie"/>
+			<Gem enableGlobal2="false" quality="20" level="19" enableGlobal1="true" skillId="SupportMinionDamage" gemId="Metadata/Items/Gems/SupportGemMinionDamage" enabled="true" nameSpec="Minion Damage"/>
+			<Gem enableGlobal2="false" skillMinionSkillCalcs="1" quality="20" level="19" enableGlobal1="true" skillId="AnimateArmour" skillMinionSkill="1" skillMinionItemSet="1" gemId="Metadata/Items/Gems/SkillGemAnimateArmour" enabled="true" nameSpec="Animate Guardian" skillMinion="AnimatedArmour"/>
+			<Gem enableGlobal2="false" quality="0" level="20" enableGlobal1="true" skillId="SupportMinionDefensiveStance" gemId="Metadata/Items/Gems/SupportGemMeatShield" enabled="true" nameSpec="Meat Shield"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Boots" mainActiveSkill="1">
+			<Gem enableGlobal2="false" skillMinionSkillCalcs="1" quality="0" level="20" enableGlobal1="true" skillId="VaalSummonSkeletons" skillMinionSkill="1" gemId="Metadata/Items/Gems/SkillGemVaalSummonSkeletons" enabled="true" nameSpec="Vaal Summon Skeletons" skillMinion="RaisedSkeleton"/>
+			<Gem enableGlobal2="false" quality="0" level="20" enableGlobal1="true" skillId="SupportAdditionalCooldown" gemId="Metadata/Items/Gems/SupportGemSecondWind" enabled="true" nameSpec="Second Wind"/>
+			<Gem enableGlobal2="false" quality="0" level="20" enableGlobal1="true" skillId="FlameDash" gemId="Metadata/Items/Gems/SkillGemFlameDash" enabled="true" nameSpec="Flame Dash"/>
+			<Gem enableGlobal2="false" quality="0" level="20" enableGlobal1="true" skillId="Convocation" gemId="Metadata/Items/Gems/SkillGemConvocation" enabled="true" nameSpec="Convocation"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Weapon 2" mainActiveSkill="1">
+			<Gem enableGlobal2="false" quality="0" level="10" enableGlobal1="true" skillId="Hatred" gemId="Metadata/Items/Gems/SkillGemHatred" enabled="true" nameSpec="Hatred"/>
+			<Gem enableGlobal2="false" quality="0" level="20" enableGlobal1="true" skillId="SupportOnslaught" gemId="Metadata/Items/Gems/SupportGemOnslaught" enabled="true" nameSpec="Onslaught"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Body Armour" mainActiveSkill="1">
+			<Gem enableGlobal2="false" skillMinionSkillCalcs="1" skillMinionCalcs="Metadata/Monsters/LeagueHeist/Robot/RobotClockworkGolemColdSpectre" quality="20" level="20" enableGlobal1="true" skillId="RaiseSpectre" skillMinionSkill="1" gemId="Metadata/Items/Gems/SkillGemRaiseSpectre" enabled="true" nameSpec="Raise Spectre" skillMinion="Metadata/Monsters/LeagueHeist/Robot/RobotClockworkGolemColdSpectre"/>
+			<Gem enableGlobal2="false" quality="0" level="9" enableGlobal1="true" skillId="SupportColdPenetration" gemId="Metadata/Items/Gems/SupportGemColdPenetration" enabled="true" nameSpec="Cold Penetration"/>
+			<Gem enableGlobal2="false" quality="0" level="20" enableGlobal1="true" skillId="SupportMulticast" gemId="Metadata/Items/Gems/SupportGemMulticast" enabled="true" nameSpec="Spell Echo"/>
+			<Gem enableGlobal2="false" quality="20" level="19" enableGlobal1="true" skillId="SupportMinionDamage" gemId="Metadata/Items/Gems/SupportGemMinionDamage" enabled="true" nameSpec="Minion Damage"/>
+			<Gem enableGlobal2="false" quality="0" level="8" enableGlobal1="true" skillId="SupportDamageAgainstChilled" gemId="Metadata/Items/Gems/SupportGemDamageAgainstChilled" enabled="true" nameSpec="Hypothermia"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Gloves" mainActiveSkill="1">
+			<Gem enableGlobal2="false" quality="20" level="19" enableGlobal1="true" skillId="ConduitSigil" gemId="Metadata/Items/Gems/SkillGemStormBrand" enabled="true" nameSpec="Storm Brand"/>
+			<Gem enableGlobal2="false" skillMinionSkillCalcs="1" quality="20" level="18" enableGlobal1="true" skillId="SummonBoneGolem" skillMinionSkill="1" gemId="Metadata/Items/Gems/SkillGemSummonCarrionGolem" enabled="true" nameSpec="Summon Carrion Golem" skillMinion="SummonedCarrionGolem"/>
+			<Gem enableGlobal2="false" skillMinionSkillCalcs="1" quality="0" level="20" enableGlobal1="true" skillId="Skitterbots" skillMinionSkill="1" gemId="Metadata/Items/Gems/SkillGemSummonSkitterbots" enabled="true" nameSpec="Summon Skitterbots" skillMinion="SkitterbotCold"/>
+			<Gem enableGlobal2="false" quality="0" level="9" enableGlobal1="true" skillId="Clarity" gemId="Metadata/Items/Gems/SkillGemClarity" enabled="true" nameSpec="Clarity"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Ring 2" mainActiveSkill="1">
+			<Gem enableGlobal2="false" skillMinionSkillCalcs="1" quality="20" level="19" enableGlobal1="true" skillId="SummonBoneGolem" skillMinionSkill="1" gemId="Metadata/Items/Gems/SkillGemSummonCarrionGolem" qualityId="Default" enabled="true" nameSpec="Summon Carrion Golem" skillMinion="SummonedCarrionGolem"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Weapon 1" mainActiveSkill="1">
+			<Gem enableGlobal2="false" quality="0" level="12" enableGlobal1="true" skillId="Hatred" gemId="Metadata/Items/Gems/SkillGemHatred" qualityId="Default" enabled="true" nameSpec="Hatred"/>
+			<Gem enableGlobal2="false" quality="0" level="13" enableGlobal1="true" skillId="SupportGenerosity" gemId="Metadata/Items/Gems/SupportGemGenerosity" qualityId="Default" enabled="true" nameSpec="Generosity"/>
+			<Gem enableGlobal2="false" quality="0" level="20" enableGlobal1="true" skillId="BoneOffering" gemId="Metadata/Items/Gems/SkillGemBoneOffering" qualityId="Default" enabled="true" nameSpec="Bone Offering"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Gloves" mainActiveSkill="1">
+			<Gem enableGlobal2="false" quality="0" level="13" enableGlobal1="true" skillId="Desecrate" gemId="Metadata/Items/Gems/SkillGemDesecrate" qualityId="Default" enabled="true" nameSpec="Desecrate"/>
+			<Gem enableGlobal2="false" quality="0" level="15" enableGlobal1="true" skillId="AccuracyAndCritsAura" gemId="Metadata/Items/Gems/SkillGemPrecision" qualityId="Default" enabled="true" nameSpec="Precision"/>
+			<Gem enableGlobal2="false" quality="0" level="16" enableGlobal1="true" skillId="QuickDodge" gemId="Metadata/Items/Gems/SkillGemDash" qualityId="Default" enabled="true" nameSpec="Dash"/>
+			<Gem enableGlobal2="false" quality="0" level="20" enableGlobal1="true" skillId="SupportAdditionalCooldown" gemId="Metadata/Items/Gems/SupportGemSecondWind" qualityId="Default" enabled="true" nameSpec="Second Wind"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Boots" mainActiveSkill="1">
+			<Gem enableGlobal2="false" quality="0" level="20" enableGlobal1="true" skillId="Convocation" gemId="Metadata/Items/Gems/SkillGemConvocation" qualityId="Default" enabled="true" nameSpec="Convocation"/>
+			<Gem enableGlobal2="false" quality="20" level="19" enableGlobal1="true" skillId="CircleOfPower" gemId="Metadata/Items/Gems/SkillGemSigilOfPower" qualityId="Default" enabled="true" nameSpec="Sigil of Power"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Ring 1" mainActiveSkill="1">
+			<Gem enableGlobal2="false" skillMinionSkillCalcs="1" quality="0" level="20" enableGlobal1="true" skillId="Skitterbots" skillMinionSkill="1" gemId="Metadata/Items/Gems/SkillGemSummonSkitterbots" qualityId="Default" enabled="true" nameSpec="Summon Skitterbots" skillMinion="SkitterbotCold"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Weapon 2" mainActiveSkill="1">
+			<Gem enableGlobal2="false" quality="0" level="14" enableGlobal1="true" skillId="Frostbite" gemId="Metadata/Items/Gems/SkillGemFrostbite" qualityId="Default" enabled="true" nameSpec="Frostbite"/>
+			<Gem enableGlobal2="false" quality="20" level="19" enableGlobal1="true" skillId="ConduitSigil" gemId="Metadata/Items/Gems/SkillGemStormBrand" qualityId="Default" enabled="true" nameSpec="Storm Brand"/>
+			<Gem enableGlobal2="false" quality="0" level="12" enableGlobal1="true" skillId="SupportCurseOnHit" gemId="Metadata/Items/Gems/SupportGemCurseOnHit" qualityId="Default" enabled="true" nameSpec="Hextouch"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" label="" enabled="true" slot="Body Armour" mainActiveSkill="1">
+			<Gem enableGlobal2="false" skillMinionSkillCalcs="1" quality="20" level="20" enableGlobal1="true" skillId="RaiseSpectre" skillMinionSkill="1" gemId="Metadata/Items/Gems/SkillGemRaiseSpectre" qualityId="Default" enabled="true" nameSpec="Raise Spectre" skillMinion="Metadata/Monsters/Guardians/GuardianFire_BlueMaps"/>
+			<Gem enableGlobal2="false" quality="0" level="12" enableGlobal1="true" skillId="SupportGreaterMultipleProjectiles" gemId="Metadata/Items/Gems/SupportGemGreaterMultipleProjectiles" qualityId="Default" enabled="true" nameSpec="Greater Multiple Projectiles"/>
+			<Gem enableGlobal2="false" quality="0" level="13" enableGlobal1="true" skillId="SupportWeaponElementalDamage" gemId="Metadata/Items/Gems/SupportGemWeaponElementalDamage" qualityId="Default" enabled="true" nameSpec="Elemental Damage with Attacks"/>
+			<Gem enableGlobal2="false" quality="0" level="20" enableGlobal1="true" skillId="SupportMulticast" gemId="Metadata/Items/Gems/SupportGemMulticast" qualityId="Default" enabled="true" nameSpec="Spell Echo"/>
+			<Gem enableGlobal2="false" quality="20" level="21" enableGlobal1="true" skillId="SupportPhysicalProjectileAttackDamage" gemId="Metadata/Items/Gems/SupportGemPhysicalProjectileAttackDamage" qualityId="Default" enabled="true" nameSpec="Vicious Projectiles"/>
+			<Gem enableGlobal2="false" quality="17" level="20" enableGlobal1="true" skillId="SupportMinionFocusFire" gemId="Metadata/Items/Gems/SupportGemDeathmark" qualityId="Default" enabled="true" nameSpec="Predator"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="nil" label="" enabled="true" slot="Weapon 1" mainActiveSkill="nil">
+			<Gem enableGlobal2="nil" quality="0" level="20" enableGlobal1="true" skillId="BoneOffering" gemId="Metadata/Items/Gems/SkillGemBoneOffering" qualityId="Default" enabled="true" nameSpec="Bone Offering"/>
+			<Gem enableGlobal2="nil" quality="0" level="18" enableGlobal1="true" skillId="SupportCurseOnHit" gemId="Metadata/Items/Gems/SupportGemCurseOnHit" qualityId="Default" enabled="true" nameSpec="Hextouch"/>
+			<Gem enableGlobal2="nil" quality="0" level="18" enableGlobal1="true" skillId="Frostbite" gemId="Metadata/Items/Gems/SkillGemFrostbite" qualityId="Default" enabled="true" nameSpec="Frostbite"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="nil" label="" enabled="true" slot="Weapon 2" mainActiveSkill="nil">
+			<Gem enableGlobal2="nil" quality="0" level="12" enableGlobal1="true" skillId="Hatred" gemId="Metadata/Items/Gems/SkillGemHatred" qualityId="Default" enabled="true" nameSpec="Hatred"/>
+			<Gem enableGlobal2="nil" quality="20" level="19" enableGlobal1="true" skillId="ConduitSigil" gemId="Metadata/Items/Gems/SkillGemStormBrand" qualityId="Default" enabled="true" nameSpec="Storm Brand"/>
+			<Gem enableGlobal2="nil" quality="0" level="18" enableGlobal1="true" skillId="SupportGenerosity" gemId="Metadata/Items/Gems/SupportGemGenerosity" qualityId="Default" enabled="true" nameSpec="Generosity"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="nil" label="" enabled="true" slot="Body Armour" mainActiveSkill="nil">
+			<Gem enableGlobal2="nil" skillMinionSkillCalcs="1" quality="20" level="20" enableGlobal1="true" skillId="RaiseSpectre" skillMinionSkill="1" gemId="Metadata/Items/Gems/SkillGemRaiseSpectre" qualityId="Default" enabled="true" nameSpec="Raise Spectre" skillMinion="Metadata/Monsters/Guardians/GuardianFire_BlueMaps"/>
+			<Gem enableGlobal2="nil" quality="0" level="18" enableGlobal1="true" skillId="SupportGreaterMultipleProjectiles" gemId="Metadata/Items/Gems/SupportGemGreaterMultipleProjectiles" qualityId="Default" enabled="true" nameSpec="Greater Multiple Projectiles"/>
+			<Gem enableGlobal2="nil" quality="0" level="18" enableGlobal1="true" skillId="SupportWeaponElementalDamage" gemId="Metadata/Items/Gems/SupportGemWeaponElementalDamage" qualityId="Default" enabled="true" nameSpec="Elemental Damage with Attacks"/>
+			<Gem enableGlobal2="nil" quality="0" level="20" enableGlobal1="true" skillId="SupportMulticast" gemId="Metadata/Items/Gems/SupportGemMulticast" qualityId="Default" enabled="true" nameSpec="Spell Echo"/>
+			<Gem enableGlobal2="nil" quality="20" level="1" enableGlobal1="true" skillId="SupportColdPenetrationPlus" gemId="Metadata/Items/Gems/SupportGemColdPenetrationPlus" qualityId="Default" enabled="true" nameSpec="Awakened Cold Penetration"/>
+			<Gem enableGlobal2="nil" quality="17" level="20" enableGlobal1="true" skillId="SupportMinionFocusFire" gemId="Metadata/Items/Gems/SupportGemDeathmark" qualityId="Default" enabled="true" nameSpec="Predator"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="nil" label="" enabled="true" slot="Weapon 1" mainActiveSkill="nil">
+			<Gem enableGlobal2="nil" quality="0" level="20" enableGlobal1="true" skillId="BoneOffering" gemId="Metadata/Items/Gems/SkillGemBoneOffering" qualityId="Default" enabled="true" nameSpec="Bone Offering"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="nil" label="" enabled="true" slot="Boots" mainActiveSkill="nil">
+			<Gem enableGlobal2="nil" quality="20" level="19" enableGlobal1="true" skillId="CircleOfPower" gemId="Metadata/Items/Gems/SkillGemSigilOfPower" qualityId="Default" enabled="true" nameSpec="Sigil of Power"/>
+			<Gem enableGlobal2="nil" quality="0" level="20" enableGlobal1="true" skillId="Convocation" gemId="Metadata/Items/Gems/SkillGemConvocation" qualityId="Default" enabled="true" nameSpec="Convocation"/>
+			<Gem enableGlobal2="nil" skillMinionSkillCalcs="1" quality="20" level="19" enableGlobal1="true" skillId="SummonBoneGolem" skillMinionSkill="1" gemId="Metadata/Items/Gems/SkillGemSummonCarrionGolem" qualityId="Default" enabled="true" nameSpec="Summon Carrion Golem" skillMinion="SummonedCarrionGolem"/>
+			<Gem enableGlobal2="nil" quality="20" level="19" enableGlobal1="true" skillId="ConduitSigil" gemId="Metadata/Items/Gems/SkillGemStormBrand" qualityId="Default" enabled="true" nameSpec="Storm Brand"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="nil" label="" enabled="true" slot="Ring 2" mainActiveSkill="nil">
+			<Gem enableGlobal2="nil" quality="0" level="18" enableGlobal1="true" skillId="Frostbite" gemId="Metadata/Items/Gems/SkillGemFrostbite" qualityId="Default" enabled="true" nameSpec="Frostbite"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="nil" label="" enabled="true" slot="Weapon 2" mainActiveSkill="nil">
+			<Gem enableGlobal2="nil" quality="0" level="12" enableGlobal1="true" skillId="Hatred" gemId="Metadata/Items/Gems/SkillGemHatred" qualityId="Default" enabled="true" nameSpec="Hatred"/>
+			<Gem enableGlobal2="nil" quality="0" level="18" enableGlobal1="true" skillId="SupportGenerosity" gemId="Metadata/Items/Gems/SupportGemGenerosity" qualityId="Default" enabled="true" nameSpec="Generosity"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="nil" label="" enabled="true" slot="Gloves" mainActiveSkill="nil">
+			<Gem enableGlobal2="nil" quality="0" level="15" enableGlobal1="true" skillId="AccuracyAndCritsAura" gemId="Metadata/Items/Gems/SkillGemPrecision" qualityId="Default" enabled="true" nameSpec="Precision"/>
+			<Gem enableGlobal2="nil" quality="0" level="16" enableGlobal1="true" skillId="QuickDodge" gemId="Metadata/Items/Gems/SkillGemDash" qualityId="Default" enabled="true" nameSpec="Dash"/>
+			<Gem enableGlobal2="nil" quality="0" level="20" enableGlobal1="true" skillId="SupportAdditionalCooldown" gemId="Metadata/Items/Gems/SupportGemSecondWind" qualityId="Default" enabled="true" nameSpec="Second Wind"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="nil" label="" enabled="true" slot="Weapon 1" mainActiveSkill="nil">
+			<Gem enableGlobal2="nil" quality="0" level="20" enableGlobal1="true" skillId="BoneOffering" gemId="Metadata/Items/Gems/SkillGemBoneOffering" qualityId="Default" enabled="true" nameSpec="Bone Offering"/>
+			<Gem enableGlobal2="nil" quality="20" level="19" enableGlobal1="true" skillId="FrostBomb" gemId="Metadata/Items/Gems/SkillGemFrostBomb" qualityId="Default" enabled="true" nameSpec="Frost Bomb"/>
+			<Gem enableGlobal2="nil" quality="0" level="13" enableGlobal1="true" skillId="Desecrate" gemId="Metadata/Items/Gems/SkillGemDesecrate" qualityId="Default" enabled="true" nameSpec="Desecrate"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="nil" label="" enabled="true" slot="Weapon 2" mainActiveSkill="nil">
+			<Gem enableGlobal2="nil" quality="0" level="12" enableGlobal1="true" skillId="Hatred" gemId="Metadata/Items/Gems/SkillGemHatred" qualityId="Default" enabled="true" nameSpec="Hatred"/>
+			<Gem enableGlobal2="nil" quality="0" level="18" enableGlobal1="true" skillId="SupportGenerosity" gemId="Metadata/Items/Gems/SupportGemGenerosity" qualityId="Default" enabled="true" nameSpec="Generosity"/>
+			<Gem enableGlobal2="nil" quality="0" level="1" enableGlobal1="true" skillId="VaalFlameblast" skillPart="1" gemId="Metadata/Items/Gems/SkillGemVaalFlameblast" qualityId="Default" enabled="true" nameSpec="Vaal Flameblast"/>
+		</Skill>
+	</Skills>
+	<Tree activeSpec="2">
+		<Spec ascendClassId="3" nodes="7388,39841,7444,19103,54447,20987,9408,36634,21984,57226,11200,27203,18033,7688,64210,39818,41190,48719,26481,65097,27659,35260,65540,65536,36915,51517,49254,39085,7960,34144,37175,12613,66560,46910,8948,11420,47251,43716,33479,60554,29712,66564,65570,66576,41263,65578,6949,43689,66585,65561,1203,31875,41472,35702,55646,60398,19374,4177,61471,65555,18865,14057,60791,46092,51923,26866,2311,34880,15046,10153,48778,63976,21033,65034,32710,26270,22062,16775,52412,11128,27929,55643,57736,36371,10904,9386,60547,25439,65552,4397,65203,13009,38989,15081,55485,63799,58218,18309,54159,52502,7594,49605,48362,42760,65568,61982,42668,36678,27163,27611,55247,5743,17735,2292,14603,10490,61320,22618,65153,19897,59650,56029,37671" treeVersion="3_12" classId="3">
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABAMDABzcm6EdFEqfUfskwI8aVeDfiivAakNGcR4I-tKbiqDmvk9ncf5JbAuJvJAzyT3AZpitHxiFYJE3MUW3PiL0LJy4k6rEgsfsinQQoS8bJaqpBLN8g6IAi3bZXuvuS64QUfAfSbE26bQMytNo8gkHiEA6xiepvor56FIp_gp_xmaeVi5Bh8y8K3htGdlb4YiOEyqYJKrsg2NfES3-szLRmE066di9-TfjakeF04_NFh2qwcW86qcI8h6mrI9Gahtr29fPFm9FRwj0OQso-u-IWFr-gU256QLa3ZMn
+			</URL>
+			<Sockets>
+				<Socket nodeId="16218" itemId="0"/>
+				<Socket nodeId="11150" itemId="0"/>
+				<Socket nodeId="61834" itemId="0"/>
+				<Socket nodeId="64583" itemId="34"/>
+				<Socket nodeId="51198" itemId="0"/>
+				<Socket nodeId="48679" itemId="0"/>
+				<Socket nodeId="2311" itemId="2"/>
+				<Socket nodeId="9408" itemId="5"/>
+				<Socket nodeId="36634" itemId="26"/>
+				<Socket nodeId="29712" itemId="22"/>
+				<Socket nodeId="21984" itemId="25"/>
+				<Socket nodeId="2491" itemId="0"/>
+				<Socket nodeId="33753" itemId="0"/>
+				<Socket nodeId="31683" itemId="0"/>
+				<Socket nodeId="23756" itemId="0"/>
+				<Socket nodeId="55190" itemId="0"/>
+				<Socket nodeId="26725" itemId="0"/>
+				<Socket nodeId="34483" itemId="0"/>
+				<Socket nodeId="10532" itemId="0"/>
+				<Socket nodeId="13170" itemId="0"/>
+				<Socket nodeId="46519" itemId="0"/>
+				<Socket nodeId="40400" itemId="0"/>
+				<Socket nodeId="33631" itemId="0"/>
+				<Socket nodeId="3109" itemId="0"/>
+				<Socket nodeId="22994" itemId="0"/>
+				<Socket nodeId="46393" itemId="0"/>
+				<Socket nodeId="7960" itemId="3"/>
+				<Socket nodeId="59585" itemId="0"/>
+				<Socket nodeId="32763" itemId="0"/>
+				<Socket nodeId="41876" itemId="0"/>
+				<Socket nodeId="9797" itemId="0"/>
+				<Socket nodeId="24970" itemId="0"/>
+				<Socket nodeId="26196" itemId="0"/>
+				<Socket nodeId="49080" itemId="0"/>
+				<Socket nodeId="61288" itemId="0"/>
+				<Socket nodeId="28475" itemId="0"/>
+				<Socket nodeId="33989" itemId="0"/>
+				<Socket nodeId="46882" itemId="0"/>
+				<Socket nodeId="17219" itemId="0"/>
+				<Socket nodeId="23984" itemId="0"/>
+				<Socket nodeId="61666" itemId="0"/>
+				<Socket nodeId="44169" itemId="0"/>
+				<Socket nodeId="22748" itemId="0"/>
+				<Socket nodeId="54127" itemId="0"/>
+				<Socket nodeId="41263" itemId="23"/>
+				<Socket nodeId="61419" itemId="0"/>
+				<Socket nodeId="60735" itemId="0"/>
+				<Socket nodeId="49684" itemId="0"/>
+				<Socket nodeId="48768" itemId="0"/>
+				<Socket nodeId="12161" itemId="0"/>
+				<Socket nodeId="61305" itemId="0"/>
+				<Socket nodeId="14993" itemId="0"/>
+				<Socket nodeId="18436" itemId="0"/>
+				<Socket nodeId="6230" itemId="0"/>
+				<Socket nodeId="36931" itemId="0"/>
+				<Socket nodeId="6910" itemId="0"/>
+				<Socket nodeId="12613" itemId="24"/>
+			</Sockets>
+		</Spec>
+		<Spec title="def" ascendClassId="3" nodes="7388,39841,7444,19103,5743,20987,36634,21984,57226,11200,27203,4177,7688,39818,32345,48719,26481,27659,36915,51517,49254,39085,7960,34144,37175,46910,8948,11420,47251,43716,33479,60554,41263,6949,43689,1203,31875,36371,55646,60791,19374,65203,22618,65097,18865,14057,35260,46092,51923,42668,64210,34880,15046,63976,48778,63799,21033,65034,32710,26270,19897,61471,52412,11128,27929,61320,60547,60398,10904,9386,59650,55485,57736,4397,25439,13009,38989,36678,16775,55643,58218,18309,55247,54159,7594,52502,49605,48362,42760,61982,41472,41190,27163,27611,54447,18033,17735,35702,14603,10490,2292,22062,65153,26866,15081,56029,37671" treeVersion="3_12" classId="3">
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABAMDABzcm6EdFEqfFm9R-48aVeDfiivAakMQUR4Im4p-Wb5PZ3FsC5AzyT3AZpitHxiFYJE3tz4i9CycuJOqxILH7IqhLxslqqkEs3yDjhPZXkuu_rNYWv5JSbE26Ym8tAzK06as-tKIQDrG-ei-ivk3Uin-Cn_GZp5NufAfzLwreG0Z74jsg-vuKpgkqukC2L3hiBEtY18y0ZhNj0ZBh9lb42pHhdfP048dqs0WwcW86qcI8h6iAKDmahtr20ZxRUeLdjkLKPoI9FYu_oFo8jrp2t2TJw==
+			</URL>
+			<Sockets>
+				<Socket nodeId="16218" itemId="0"/>
+				<Socket nodeId="11150" itemId="0"/>
+				<Socket nodeId="61834" itemId="0"/>
+				<Socket nodeId="24970" itemId="2"/>
+				<Socket nodeId="51198" itemId="0"/>
+				<Socket nodeId="48679" itemId="0"/>
+				<Socket nodeId="2311" itemId="2"/>
+				<Socket nodeId="9408" itemId="5"/>
+				<Socket nodeId="36634" itemId="26"/>
+				<Socket nodeId="34483" itemId="0"/>
+				<Socket nodeId="21984" itemId="25"/>
+				<Socket nodeId="2491" itemId="0"/>
+				<Socket nodeId="33753" itemId="0"/>
+				<Socket nodeId="31683" itemId="0"/>
+				<Socket nodeId="22994" itemId="0"/>
+				<Socket nodeId="55190" itemId="33"/>
+				<Socket nodeId="64583" itemId="22"/>
+				<Socket nodeId="26725" itemId="0"/>
+				<Socket nodeId="61305" itemId="0"/>
+				<Socket nodeId="54127" itemId="0"/>
+				<Socket nodeId="46519" itemId="0"/>
+				<Socket nodeId="33631" itemId="0"/>
+				<Socket nodeId="6230" itemId="0"/>
+				<Socket nodeId="3109" itemId="0"/>
+				<Socket nodeId="60735" itemId="0"/>
+				<Socket nodeId="46393" itemId="0"/>
+				<Socket nodeId="23756" itemId="0"/>
+				<Socket nodeId="59585" itemId="39"/>
+				<Socket nodeId="14993" itemId="39"/>
+				<Socket nodeId="12161" itemId="0"/>
+				<Socket nodeId="9797" itemId="24"/>
+				<Socket nodeId="10532" itemId="0"/>
+				<Socket nodeId="26196" itemId="0"/>
+				<Socket nodeId="13170" itemId="22"/>
+				<Socket nodeId="49080" itemId="22"/>
+				<Socket nodeId="44169" itemId="22"/>
+				<Socket nodeId="33989" itemId="0"/>
+				<Socket nodeId="40400" itemId="0"/>
+				<Socket nodeId="17219" itemId="0"/>
+				<Socket nodeId="46882" itemId="0"/>
+				<Socket nodeId="32763" itemId="0"/>
+				<Socket nodeId="61419" itemId="0"/>
+				<Socket nodeId="41263" itemId="23"/>
+				<Socket nodeId="18436" itemId="0"/>
+				<Socket nodeId="61666" itemId="0"/>
+				<Socket nodeId="22748" itemId="0"/>
+				<Socket nodeId="23984" itemId="0"/>
+				<Socket nodeId="49684" itemId="0"/>
+				<Socket nodeId="48768" itemId="0"/>
+				<Socket nodeId="41876" itemId="0"/>
+				<Socket nodeId="61288" itemId="0"/>
+				<Socket nodeId="12613" itemId="24"/>
+				<Socket nodeId="7960" itemId="3"/>
+				<Socket nodeId="29712" itemId="22"/>
+				<Socket nodeId="36931" itemId="0"/>
+				<Socket nodeId="6910" itemId="0"/>
+				<Socket nodeId="28475" itemId="0"/>
+			</Sockets>
+		</Spec>
+	</Tree>
+	<Notes>
+		
+	</Notes>
+	<TreeView searchStr="" zoomY="77.575005562225" showHeatMap="false" zoomLevel="4" showStatDifferences="true" zoomX="277.23665415429"/>
+	<Items activeItemSet="1" useSecondWeaponSet="false">
+		<Item id="1">
+			Rarity: RARE
+Whispering Prism
+Ghastly Eye Jewel
+Unique ID: 3123616fac0528af02a55c654ee569e92be64440093831e24f0887e85db9d256
+Item Level: 56
+LevelReq: 32
+Implicits: 0
++26 to maximum Energy Shield
++23 to maximum Life
+Minions have 9% increased maximum Life
+		</Item>
+		<Item id="2">
+			Rarity: RARE
+Entropy Stone
+Small Cluster Jewel
+Unique ID: 9edf52c4842f29c4c28f376771026754af32ed8f5916a29da7cb5e6939fba3b5
+Item Level: 77
+LevelReq: 54
+Implicits: 2
+{crafted}Adds 2 Passive Skills
+{crafted}Added Small Passive Skills grant: 6% increased maximum Energy Shield
+Added Small Passive Skills also grant: +4% to Chaos Resistance
+Added Small Passive Skills also grant: 3% increased Damage
+1 Added Passive Skill is Energy From Naught
+		</Item>
+		<Item id="3">
+			Rarity: RARE
+Carrion Solace
+Large Cluster Jewel
+Unique ID: 0e011ac1f0bb8d2d1ddb6c82845b59adb5ac6418308747842509326df7fa3149
+Item Level: 73
+LevelReq: 40
+Implicits: 3
+{crafted}Adds 8 Passive Skills
+{crafted}2 Added Passive Skills are Jewel Sockets
+{crafted}Added Small Passive Skills grant: Minions deal 10% increased Damage
+1 Added Passive Skill is Call to the Slaughter
+1 Added Passive Skill is Feasting Fiends
+1 Added Passive Skill is Renewal
+		</Item>
+		<Item id="4">
+			Rarity: RARE
+Ancient Sphere
+Ghastly Eye Jewel
+Unique ID: 47c62d18f086a6d08f048ccf0d1d36bd0183401790d26c89bb96b3143f4adadb
+Item Level: 71
+LevelReq: 32
+Implicits: 0
++29 to maximum Energy Shield
++23 to maximum Life
+Minions have 6% increased Movement Speed
+Minions have +11% to Chaos Resistance
+		</Item>
+		<Item id="5">
+			Rarity: RARE
+Apocalypse Spark
+Medium Cluster Jewel
+Unique ID: 6980f75341ee4371ed843058691f53e71faa91065d40a3c84c7ede1a4d5595af
+Item Level: 71
+LevelReq: 54
+Implicits: 3
+{crafted}Adds 4 Passive Skills
+{crafted}1 Added Passive Skill is a Jewel Socket
+{crafted}Added Small Passive Skills grant: Minions have 12% increased maximum Life
+Added Small Passive Skills also grant: +3 to Intelligence
+Added Small Passive Skills also grant: +4% to Lightning Resistance
+1 Added Passive Skill is Renewal
+		</Item>
+		<Item id="6">
+			Rarity: RARE
+Foul Globe
+Ghastly Eye Jewel
+Unique ID: 411a5b397aaa076f22f1e7a0d214490d812ac6f90e3cd31332c8d6615c0b21b5
+Item Level: 82
+LevelReq: 32
+Implicits: 0
++26 to maximum Energy Shield
++24 to maximum Life
+Regenerate 0.5% of Life per second while moving
+		</Item>
+		<Item id="7">
+			Rarity: UNIQUE
+Mon&apos;tregul&apos;s Grasp
+Void Sceptre
+Unique ID: 9d90355e6fcd3e81898c6af964b8b81136536ef57c2f5bb0a567b5631707c5f8
+Item Level: 72
+Quality: 20
+Sockets: R-W-B
+LevelReq: 68
+Implicits: 1
+40% increased Elemental Damage
+50% reduced maximum number of Raised Zombies
+Raised Zombies have +5000 to maximum Life
+Raised Zombies have +25% to all Resistances
+25% increased Raised Zombie Size
+Enemies Killed by Zombies&apos; Hits Explode, dealing 20% of their Life as Fire Damage
+Raised Zombies deal 99% more Physical Damage
+Corrupted
+		</Item>
+		<Item id="8">
+			Rarity: MAGIC
+Chemist&apos;s Quartz Flask of Adrenaline
+Unique ID: 23a5cc11ba57205cb9145b9e77d2152cc6661aaae7742dd8285512000a422ef9
+Item Level: 84
+Quality: 20
+LevelReq: 27
+Implicits: 0
+21% reduced Charges used
+29% increased Movement Speed during Flask effect
+		</Item>
+		<Item id="9">
+			Rarity: UNIQUE
+Rumi&apos;s Concoction
+Granite Flask
+Unique ID: 557d461cdd6f3ddc83cc84448de35119cb80058ae75a72a1994142de2b2af550
+Item Level: 71
+Quality: 20
+LevelReq: 68
+Implicits: 0
++18% Chance to Block Attack Damage during Flask effect
++7% Chance to Block Spell Damage during Flask effect
+		</Item>
+		<Item id="10">
+			Rarity: RARE
+Plague Medallion
+Jade Amulet
+Unique ID: 32a3a8648b47c60824036d6b7144c25206b957bd78d9eb7a24cbb9767b860c8a
+Crusader Item
+Item Level: 75
+LevelReq: 60
+Implicits: 2
+{crafted}Allocates Ravenous Horde
++32 to Dexterity
++18 to Dexterity
+13% increased Intelligence
++41 to maximum Energy Shield
++86 to maximum Life
++2% to maximum Chance to Block Spell Damage
+{crafted}18% increased maximum Energy Shield
+		</Item>
+		<Item id="11">
+			Rarity: RARE
+Pandemonium Visage
+Bone Helmet
+Unique ID: 7c72402c7844845523e06c1e1b1cac375b5fd354c10c01c72e13951251d6ab90
+Item Level: 73
+Quality: 20
+Sockets: B-B-R-B
+LevelReq: 73
+Implicits: 1
+Minions deal 19% increased Damage
++2 to Level of Socketed Minion Gems
++13 to Strength
++75 to maximum Life
+Minions have 19% increased maximum Life
+21% increased Stun and Block Recovery
+{crafted}+1 to maximum number of Raised Zombies
+{crafted}+1 to maximum number of Skeletons
+		</Item>
+		<Item id="12">
+			Rarity: MAGIC
+Experimenter&apos;s Basalt Flask of Warding
+Unique ID: e7159261821ce38e399d3b458139d94f98413a289f78a40dfb358fcc46d323fd
+Item Level: 69
+Quality: 20
+LevelReq: 40
+Implicits: 0
+Immune to Curses during Flask effect
+Removes Curses on use
+34% increased Duration
+		</Item>
+		<Item id="13">
+			Rarity: RARE
+Honour League
+Sorcerer Boots
+Unique ID: 21969b97e50f013481cb2555be6980e3fe30e457eb44e85db867a11de4054fe8
+Elder Item
+Item Level: 85
+Quality: 20
+Sockets: B-B-B-B
+LevelReq: 67
+Implicits: 0
++37 to Intelligence
++26 to maximum Energy Shield
++1 to Level of all Raise Spectre Gems
++39% to Lightning Resistance
+{crafted}23% increased Movement Speed
+		</Item>
+		<Item id="14">
+			Rarity: RARE
+Horror Lock
+Crystal Belt
+Unique ID: 4fbf32a3050ec3f46ec23e5eb194ba31152cb224ea22819d135b532187c83bdf
+Item Level: 74
+LevelReq: 79
+Implicits: 1
++78 to maximum Energy Shield
+7% reduced Enemy Stun Threshold
++100 to maximum Life
++30% to Chaos Resistance
+{crafted}+35% to Lightning Resistance
+		</Item>
+		<Item id="15">
+			Rarity: UNIQUE
+Blood of the Karui
+Sanctified Life Flask
+Unique ID: a2c17d2ba90c92f409d8bdff3937d68f1dc744131cfaa3d8cd7e8397b1df8525
+Item Level: 71
+Quality: 20
+LevelReq: 50
+Implicits: 0
+100% increased Life Recovered
+17% increased Recovery rate
+Recover Full Life at the end of the Flask Effect
+		</Item>
+		<Item id="16">
+			Rarity: UNIQUE
+Victario&apos;s Charity
+Laminated Kite Shield
+Unique ID: 6b763d8a6199c0e9341694bab7b0921995fb72ced0bd3ae9295b8a8c4d076588
+Item Level: 78
+Quality: 20
+Sockets: G-B-R
+LevelReq: 50
+Implicits: 1
++8% to all Elemental Resistances
++61 to maximum Life
++25% to Lightning Resistance
++11% to Chaos Resistance
+20% increased Area of Effect of Aura Skills
+10% chance to grant a Power Charge to nearby Allies on Kill
+5% chance to grant a Frenzy Charge to nearby Allies on Hit
+		</Item>
+		<Item id="17">
+			Rarity: RARE
+Hate Mantle
+Necromancer Silks
+Unique ID: d5fc2548b76cc89e0fdf48819d61e6d416d7f301376e3fd536dee1e2507b77cc
+Item Level: 83
+Quality: 20
+Sockets: B-G-B-B-B-G
+LevelReq: 59
+Implicits: 0
++74 to maximum Energy Shield
+31% increased Energy Shield
++35% to Fire Resistance
++22% to Lightning Resistance
+13% increased Stun and Block Recovery
+{crafted}74% increased Energy Shield
+		</Item>
+		<Item id="18">
+			Rarity: RARE
+Beast Vise
+Samite Gloves
+Unique ID: 01d3d922c06d5637d2318224bb997600e0bcfec26239189b24ddc0f484a32ffd
+Item Level: 72
+Quality: 20
+Sockets: B-B-B-B
+LevelReq: 47
+Implicits: 0
++48 to maximum Energy Shield
+38% increased Energy Shield
++40% to Cold Resistance
++30% to Lightning Resistance
+15% increased Stun and Block Recovery
+{crafted}73% increased Energy Shield
+		</Item>
+		<Item id="19">
+			Rarity: RARE
+Onslaught Grip
+Two-Stone Ring
+Unique ID: 7d9f246d37230c502d97164bb4c08d8ad8f54f7a38448831242587e3dde49938
+Item Level: 79
+LevelReq: 59
+Implicits: 1
++16% to Fire and Cold Resistances
++16 to Strength
++45 to maximum Energy Shield
+17% increased Rarity of Items found
++13% to all Elemental Resistances
++19% to Chaos Resistance
+{crafted}+53 to maximum Life
+		</Item>
+		<Item id="20">
+			Rarity: RARE
+Viper Twirl
+Two-Stone Ring
+Unique ID: 4479a966ae8d5a355f94a1072cab340895d20a8922194aeab50c141963cbcd6c
+Item Level: 72
+LevelReq: 57
+Implicits: 1
++16% to Cold and Lightning Resistances
+Regenerate 15.3 Life per second
++22 to maximum Mana
++41% to Fire Resistance
++42% to Cold Resistance
+{crafted}+47 to maximum Life
+		</Item>
+		<Item id="21">
+			Rarity: MAGIC
+Avenger&apos;s Quicksilver Flask of Adrenaline
+Unique ID: 2f0cbe2ad4f0b9a4c4020655969b1df9b4467992bc831fe39d3956d9a408c7df
+Item Level: 71
+Quality: 20
+LevelReq: 9
+Implicits: 0
+Recharges 5 Charges when you take a Critical Strike
+22% increased Movement Speed during Flask effect
+		</Item>
+		<Item id="22">
+			Rarity: RARE
+Apocalypse Vessel
+Medium Cluster Jewel
+Unique ID: 392ccd2d1e2c9ba49dcf5b5b2c40d8ff103790f72ffdc5d5d93272b763b2f82b
+Item Level: 76
+LevelReq: 40
+Implicits: 3
+{crafted}Adds 4 Passive Skills
+{crafted}1 Added Passive Skill is a Jewel Socket
+{crafted}Added Small Passive Skills grant: Minions have 12% increased maximum Life
+Added Small Passive Skills also grant: +3% to Chaos Resistance
+Added Small Passive Skills also grant: +3 to Intelligence
+1 Added Passive Skill is Dread March
+1 Added Passive Skill is Renewal
+		</Item>
+		<Item id="23">
+			Rarity: UNIQUE
+Unending Hunger
+Cobalt Jewel
+Unique ID: 83055c868a589a99aa5a85054fb501a24bb4882d47d290f26dbde7e53933dd1e
+Item Level: 80
+Radius: Medium
+Limited to: 2
+Implicits: 0
+Minions have 8% increased Area of Effect
+With at least 40 Intelligence in Radius, Raised Spectres have a 50% chance to gain Soul Eater for 20 seconds on Kill
+		</Item>
+		<Item id="24">
+			Rarity: RARE
+Ghoul Star
+Small Cluster Jewel
+Unique ID: c5e964c2d5d2f033ea573e70131feccd9f9716adcb47084b12ece39417b54862
+Item Level: 82
+LevelReq: 62
+Implicits: 2
+{crafted}Adds 2 Passive Skills
+{crafted}Added Small Passive Skills grant: 6% increased maximum Energy Shield
+Added Small Passive Skills also grant: +3% to Chaos Resistance
+Added Small Passive Skills also grant: 2% increased Damage
+Added Small Passive Skills also grant: +9 to Dexterity
+1 Added Passive Skill is Energy From Naught
+		</Item>
+		<Item id="25">
+			Rarity: RARE
+Carrion Shard
+Cobalt Jewel
+Unique ID: 486517ea681b8ba303f34549295d2443eebb86e05c2e74192c2acbeb5d0e02cd
+Item Level: 73
+Implicits: 0
+14% increased Lightning Damage
+15% increased Mana Regeneration Rate
++12% to Fire and Cold Resistances
++11% to Cold and Lightning Resistances
+		</Item>
+		<Item id="26">
+			Rarity: RARE
+Honour Dew
+Cobalt Jewel
+Unique ID: 9eafc8899a9d853474882ad09ba2a3ea03b601ca4b77b688ec31f14249b28536
+Item Level: 83
+Implicits: 0
+4% increased Cast Speed with Fire Skills
+7% increased maximum Life
++9% to all Elemental Resistances
+23% increased Minion Accuracy Rating
+		</Item>
+		<Item id="27">
+			Rarity: RARE
+Entropy Finger
+Unset Ring
+Unique ID: 09779f0a54b88f38fbc72b1e4ad1318e7d06ebc175f2d907571103dd0f73af24
+Item Level: 81
+Sockets: B
+LevelReq: 5
+Implicits: 1
+Has 1 Socket
++29 to maximum Energy Shield
++16% to all Elemental Resistances
++23% to Cold Resistance
++32% to Lightning Resistance
+{crafted}+42 to maximum Life
+		</Item>
+		<Item id="28">
+			Rarity: UNIQUE
+Triad Grip
+Mesh Gloves
+Unique ID: 84f0915dad55821ae027704be3aa8b30a2b440bc458982ed60c18f15e03659f0
+Item Level: 70
+Quality: 20
+Sockets: G-G-G-G
+LevelReq: 32
+Implicits: 0
+120% increased Armour and Energy Shield
+Minions convert 25% of Physical Damage to Fire Damage per Red Socket
+Minions convert 25% of Physical Damage to Cold Damage per Green Socket
+Minions convert 25% of Physical Damage to Lightning Damage per Blue Socket
+Minions convert 25% of Physical Damage to Chaos Damage per White Socket
+Minions have 8% chance to Freeze, Shock and Ignite
+		</Item>
+		<Item id="29">
+			Rarity: RARE
+Beast Spur
+Samite Slippers
+Unique ID: 56f0e95d0580b22d180eb216e1379a0e8af394da3019769ed24b8fb267236f65
+Elder Item
+Item Level: 85
+Quality: 20
+Sockets: B-R-B
+LevelReq: 44
+Implicits: 0
+55% increased Energy Shield
++1 to Level of all Raise Spectre Gems
++44% to Cold Resistance
+34% chance to Avoid being Stunned
+{crafted}23% increased Movement Speed
+		</Item>
+		<Item id="30">
+			Rarity: RARE
+Honour Finger
+Unset Ring
+Unique ID: cf4942e15180786039e9728fe0096416a531a9764fcd644cc8d6a00d77b2a79f
+Redeemer Item
+Item Level: 82
+Sockets: B
+LevelReq: 5
+Implicits: 1
+Has 1 Socket
++79 to maximum Life
++14% to all Elemental Resistances
++33% to Cold Resistance
+Minions deal 16% increased Damage
+{crafted}+22% to Fire Resistance
+		</Item>
+		<Item id="31">
+			Rarity: RARE
+Rapture Guardian
+Vaal Regalia
+Unique ID: 991f94e0d365e4c7d17ac5881194299c8f2c0e2097e0c3a9d9b21f2ad53f493b
+Item Level: 84
+Quality: 20
+Sockets: B-G-R-B-G-B
+LevelReq: 68
+Implicits: 0
++114 to maximum Life
++20 to maximum Mana
++46% to Fire Resistance
++43% to Cold Resistance
+22% increased Stun and Block Recovery
+{crafted}+59 to maximum Energy Shield
+		</Item>
+		<Item id="32">
+			Rarity: UNIQUE
+The Black Cane
+Royal Sceptre
+Quality: 20
+Sockets: B-B-B
+LevelReq: 50
+Implicits: 1
+24% increased Elemental Damage
+{range:0.5}+(20-30) to Intelligence
+{range:0.5}(8-15)% increased Cast Speed
+{range:0.5}(40-60)% increased Mana Regeneration Rate
+{range:0.5}Minions deal (40-60)% increased Damage
+Each Summoned Phantasm grants you Phantasmal Might
+			<ModRange range="0.5" id="2"/>
+			<ModRange range="0.5" id="3"/>
+			<ModRange range="0.5" id="4"/>
+			<ModRange range="0.5" id="5"/>
+		</Item>
+		<Item id="33">
+			Rarity: RARE
+Carrion Solace
+Large Cluster Jewel
+Item Level: 73
+LevelReq: 40
+Implicits: 3
+{crafted}Adds 8 Passive Skills
+{crafted}2 Added Passive Skills are Jewel Sockets
+{crafted}Added Small Passive Skills grant: Minions deal 10% increased Damage
+1 Added Passive Skill is Call to the Slaughter
+1 Added Passive Skill is Feasting Fiends
+1 Added Passive Skill is Renewal
+		</Item>
+		<Item id="34">
+			Rarity: RARE
+Apocalypse Vessel
+Medium Cluster Jewel
+Item Level: 76
+LevelReq: 40
+Implicits: 3
+{crafted}Adds 4 Passive Skills
+{crafted}1 Added Passive Skill is a Jewel Socket
+{crafted}Added Small Passive Skills grant: Minions have 12% increased maximum Life
+Added Small Passive Skills also grant: +3% to Chaos Resistance
+Added Small Passive Skills also grant: +3 to Intelligence
+1 Added Passive Skill is Dread March
+1 Added Passive Skill is Renewal
+		</Item>
+		<Item id="35">
+			Rarity: RARE
+Carrion Solace
+Large Cluster Jewel
+Unique ID: 0e011ac1f0bb8d2d1ddb6c82845b59adb5ac6418308747842509326df7fa3149
+Item Level: 73
+LevelReq: 40
+Implicits: 3
+{crafted}Adds 8 Passive Skills
+{crafted}2 Added Passive Skills are Jewel Sockets
+{crafted}Added Small Passive Skills grant: Minions deal 10% increased Damage
+1 Added Passive Skill is Call to the Slaughter
+1 Added Passive Skill is Feasting Fiends
+1 Added Passive Skill is Renewal
+		</Item>
+		<Item id="36">
+			Rarity: RARE
+Carrion Solace
+Large Cluster Jewel
+Unique ID: 0e011ac1f0bb8d2d1ddb6c82845b59adb5ac6418308747842509326df7fa3149
+Item Level: 73
+LevelReq: 40
+Implicits: 3
+{crafted}Adds 8 Passive Skills
+{crafted}2 Added Passive Skills are Jewel Sockets
+{crafted}Added Small Passive Skills grant: Minions deal 10% increased Damage
+1 Added Passive Skill is Call to the Slaughter
+1 Added Passive Skill is Feasting Fiends
+1 Added Passive Skill is Renewal
+		</Item>
+		<Item id="37">
+			Rarity: RARE
+Apocalypse Spark
+Medium Cluster Jewel
+Unique ID: 6980f75341ee4371ed843058691f53e71faa91065d40a3c84c7ede1a4d5595af
+Item Level: 71
+LevelReq: 54
+Implicits: 3
+{crafted}Adds 4 Passive Skills
+{crafted}1 Added Passive Skill is a Jewel Socket
+{crafted}Added Small Passive Skills grant: Minions have 12% increased maximum Life
+Added Small Passive Skills also grant: +3 to Intelligence
+Added Small Passive Skills also grant: +4% to Lightning Resistance
+1 Added Passive Skill is Renewal
+		</Item>
+		<Item id="38">
+			Rarity: RARE
+Apocalypse Spark
+Medium Cluster Jewel
+Unique ID: 6980f75341ee4371ed843058691f53e71faa91065d40a3c84c7ede1a4d5595af
+Item Level: 71
+LevelReq: 54
+Implicits: 3
+{crafted}Adds 4 Passive Skills
+{crafted}1 Added Passive Skill is a Jewel Socket
+{crafted}Added Small Passive Skills grant: Minions have 12% increased maximum Life
+Added Small Passive Skills also grant: +3 to Intelligence
+Added Small Passive Skills also grant: +4% to Lightning Resistance
+1 Added Passive Skill is Renewal
+		</Item>
+		<Item id="39">
+			Rarity: RARE
+Entropy Stone
+Small Cluster Jewel
+Unique ID: 9edf52c4842f29c4c28f376771026754af32ed8f5916a29da7cb5e6939fba3b5
+Item Level: 77
+LevelReq: 54
+Implicits: 2
+{crafted}Adds 2 Passive Skills
+{crafted}Added Small Passive Skills grant: 6% increased maximum Energy Shield
+Added Small Passive Skills also grant: +4% to Chaos Resistance
+Added Small Passive Skills also grant: 3% increased Damage
+1 Added Passive Skill is Energy From Naught
+		</Item>
+		<Item id="40">
+			Rarity: RARE
+Entropy Stone
+Small Cluster Jewel
+Unique ID: 9edf52c4842f29c4c28f376771026754af32ed8f5916a29da7cb5e6939fba3b5
+Item Level: 77
+LevelReq: 54
+Implicits: 2
+{crafted}Adds 2 Passive Skills
+{crafted}Added Small Passive Skills grant: 6% increased maximum Energy Shield
+Added Small Passive Skills also grant: +4% to Chaos Resistance
+Added Small Passive Skills also grant: 3% increased Damage
+1 Added Passive Skill is Energy From Naught
+		</Item>
+		<Item id="41">
+			Rarity: RARE
+Ghoul Song
+Prophecy Wand
+Unique ID: 080c6ee81e7d4fae96f9d23ddac53f48f4666a935032ed140ce069de9f735dd5
+Item Level: 85
+Quality: 20
+Sockets: B-B-G
+LevelReq: 68
+Implicits: 1
+38% increased Spell Damage
+10% increased Cold Damage
+103% increased Critical Strike Chance for Spells
+0.34% of Physical Attack Damage Leeched as Life
+Minions deal 64% increased Damage
+Minions have 5% chance to deal Double Damage
+{crafted}Trigger a Socketed Spell when you Use a Skill
+		</Item>
+		<Item id="42">
+			Rarity: UNIQUE
+The Jinxed Juju
+Citrine Amulet
+Unique ID: c5592f70c4d4cfa4e39ea68f6ec089e0cc544240a79bce25586df25143686ab7
+Item Level: 71
+LevelReq: 48
+Implicits: 2
+{crafted}Allocates Ravenous Horde
++28 to Strength and Dexterity
++44 to Intelligence
++30% to Chaos Resistance
+13% increased Effect of your Curses
+13% increased effect of Non-Curse Auras from your Skills
+10% of Damage from Hits is taken from your Spectres&apos; Life before you
+		</Item>
+		<Item id="43">
+			Rarity: UNIQUE
+Profane Proxy
+Unset Ring
+Unique ID: be270cedc2e9bb1786e59bbf51aba206a0e0393d41ef6944228caa99c2201e5e
+Item Level: 72
+Sockets: B
+LevelReq: 5
+Implicits: 1
+Has 1 Socket
++3 to Level of Socketed Curse Gems
++22% to Cold Resistance
++30% to Lightning Resistance
+Left Ring Slot: Your Chilling Skitterbot&apos;s Aura applies Socketed Hex Curse instead
+Right Ring Slot: Your Shocking Skitterbot&apos;s Aura applies Socketed Hex Curse instead
+		</Item>
+		<Item id="44">
+			Rarity: RARE
+Fate Goad
+Convoking Wand
+Item Level: 84
+Quality: 20
+Sockets: B-B-R
+LevelReq: 72
+Implicits: 1
+Can roll Minion Modifiers
+Physical Damage: 36-67 (augmented)
+Critical Strike Chance: 7.00%
+Attacks per Second: 1.40
+Int: 242
++53 to Intelligence
+15% increased Spell Damage
+21% increased Cast Speed
++1 to Level of all Minion Skill Gems
+30% increased Projectile Speed
+Note: ~price 45 chaos
+		</Item>
+		<Item id="45">
+			Rarity: RARE
+Blood Spire
+Convoking Wand
+Unique ID: f87a4bca9b707876076d98d390b7d071dc6c4bb055b842bbcd0b65153719b73d
+Item Level: 78
+Quality: 20
+Sockets: G-R-B
+LevelReq: 72
+Implicits: 1
+Can roll Minion Modifiers
++21% to Global Critical Strike Multiplier
++70 to maximum Mana
++1 to Level of all Minion Skill Gems
++33% to Fire Resistance
+38% increased Projectile Speed
+{crafted}Minions have 17% increased maximum Life
+{crafted}Minions deal 19% increased Damage
+		</Item>
+		<Slot name="Weapon 1" itemId="41"/>
+		<Slot name="Flask 3" itemId="8"/>
+		<Slot name="Gloves" itemId="28"/>
+		<Slot name="Belt" itemId="14"/>
+		<Slot name="Flask 5" itemId="21"/>
+		<Slot name="Helmet" itemId="11"/>
+		<Slot name="Flask 1" itemId="15"/>
+		<Slot name="Flask 4" itemId="12"/>
+		<Slot name="Flask 2" itemId="9"/>
+		<Slot name="Weapon 2" itemId="45"/>
+		<Slot name="Ring 2" itemId="43"/>
+		<Slot name="Body Armour" itemId="31"/>
+		<Slot name="Ring 1" itemId="30"/>
+		<Slot name="Boots" itemId="13"/>
+		<Slot name="Amulet" itemId="42"/>
+		<ItemSet useSecondWeaponSet="false" id="1">
+			<Slot name="Weapon 1Swap Abyssal Socket 5" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 2" itemId="0"/>
+			<Slot name="Weapon 1" itemId="41"/>
+			<Slot name="Boots Abyssal Socket 5" itemId="0"/>
+			<Slot name="Weapon 1Swap Abyssal Socket 2" itemId="0"/>
+			<Slot name="Belt Abyssal Socket 2" itemId="0"/>
+			<Slot name="Flask 3" itemId="8"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 3" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 5" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 5" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 4" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 6" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 6" itemId="0"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 1" itemId="0"/>
+			<Slot name="Boots Abyssal Socket 3" itemId="0"/>
+			<Slot name="Helmet Abyssal Socket 1" itemId="0"/>
+			<Slot name="Belt Abyssal Socket 6" itemId="0"/>
+			<Slot name="Helmet Abyssal Socket 2" itemId="0"/>
+			<Slot name="Gloves" itemId="28"/>
+			<Slot name="Helmet Abyssal Socket 3" itemId="0"/>
+			<Slot name="Weapon 1Swap Abyssal Socket 1" itemId="0"/>
+			<Slot name="Helmet Abyssal Socket 4" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 1" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 4" itemId="0"/>
+			<Slot name="Belt" itemId="14"/>
+			<Slot name="Gloves Abyssal Socket 4" itemId="0"/>
+			<Slot name="Boots Abyssal Socket 4" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 2" itemId="0"/>
+			<Slot name="Flask 5" itemId="21"/>
+			<Slot name="Boots Abyssal Socket 2" itemId="0"/>
+			<Slot name="Belt Abyssal Socket 3" itemId="0"/>
+			<Slot name="Body Armour Abyssal Socket 1" itemId="0"/>
+			<Slot name="Gloves Abyssal Socket 1" itemId="0"/>
+			<Slot name="Helmet Abyssal Socket 5" itemId="0"/>
+			<Slot name="Helmet Abyssal Socket 6" itemId="0"/>
+			<Slot name="Helmet" itemId="11"/>
+			<Slot name="Flask 1" itemId="15"/>
+			<Slot name="Gloves Abyssal Socket 5" itemId="0"/>
+			<Slot name="Body Armour Abyssal Socket 2" itemId="0"/>
+			<Slot name="Boots Abyssal Socket 6" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 3" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 3" itemId="0"/>
+			<Slot name="Belt Abyssal Socket 4" itemId="0"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 2" itemId="0"/>
+			<Slot name="Belt Abyssal Socket 1" itemId="0"/>
+			<Slot name="Body Armour Abyssal Socket 3" itemId="0"/>
+			<Slot name="Flask 4" itemId="12"/>
+			<Slot name="Flask 2" itemId="9"/>
+			<Slot name="Belt Abyssal Socket 5" itemId="0"/>
+			<Slot name="Weapon 1Swap Abyssal Socket 3" itemId="0"/>
+			<Slot name="Weapon 2" itemId="45"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 6" itemId="0"/>
+			<Slot name="Boots Abyssal Socket 1" itemId="0"/>
+			<Slot name="Body Armour Abyssal Socket 4" itemId="0"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 4" itemId="0"/>
+			<Slot name="Weapon 2 Swap" itemId="0"/>
+			<Slot name="Weapon 1 Swap" itemId="0"/>
+			<Slot name="Weapon 1Swap Abyssal Socket 6" itemId="0"/>
+			<Slot name="Ring 2" itemId="43"/>
+			<Slot name="Gloves Abyssal Socket 2" itemId="0"/>
+			<Slot name="Body Armour Abyssal Socket 6" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 1" itemId="0"/>
+			<Slot name="Body Armour" itemId="31"/>
+			<Slot name="Gloves Abyssal Socket 3" itemId="0"/>
+			<Slot name="Ring 1" itemId="30"/>
+			<Slot name="Weapon 1Swap Abyssal Socket 4" itemId="0"/>
+			<Slot name="Body Armour Abyssal Socket 5" itemId="0"/>
+			<Slot name="Gloves Abyssal Socket 6" itemId="0"/>
+			<Slot name="Boots" itemId="13"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 5" itemId="0"/>
+			<Slot name="Amulet" itemId="42"/>
+		</ItemSet>
+	</Items>
+	<Config>
+		<Input name="conditionLeeching" boolean="true"/>
+		<Input name="conditionEnemyChilled" boolean="true"/>
+		<Input name="enemyIsBoss" string="None"/>
+		<Input name="critChanceLucky" boolean="true"/>
+		<Input name="overrideFrenzyCharges" number="0"/>
+		<Input name="sigilOfPowerStages" number="4"/>
+		<Input name="multiplierSummonedMinion" number="15"/>
+		<Input name="minionsOverrideFrenzyCharges" number="1"/>
+		<Input name="conditionEnemyFrozen" boolean="true"/>
+		<Input name="conditionConsumedCorpseRecently" boolean="true"/>
+	</Config>
+</PathOfBuilding>

@@ -1,0 +1,693 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding>
+	<Build level="61" targetVersion="3_0" pantheonMajorGod="None" bandit="None" className="Ranger" ascendClassName="Raider" mainSocketGroup="4" viewMode="NOTES" pantheonMinorGod="None">
+		<PlayerStat stat="AverageHit" value="0"/>
+		<PlayerStat stat="Speed" value="0"/>
+		<PlayerStat stat="PreEffectiveCritChance" value="0"/>
+		<PlayerStat stat="CritChance" value="0"/>
+		<PlayerStat stat="CritMultiplier" value="0"/>
+		<PlayerStat stat="TotalDPS" value="0"/>
+		<PlayerStat stat="TotalDot" value="0"/>
+		<PlayerStat stat="WithBleedDPS" value="0"/>
+		<PlayerStat stat="WithIgniteDPS" value="0"/>
+		<PlayerStat stat="WithPoisonDPS" value="0"/>
+		<PlayerStat stat="TotalDotDPS" value="0"/>
+		<PlayerStat stat="CullingDPS" value="0"/>
+		<PlayerStat stat="CombinedDPS" value="0"/>
+		<PlayerStat stat="Cooldown" value="1.023"/>
+		<PlayerStat stat="AreaOfEffectRadius" value="10"/>
+		<PlayerStat stat="ManaCost" value="0"/>
+		<PlayerStat stat="LifeCost" value="0"/>
+		<PlayerStat stat="ESCost" value="0"/>
+		<PlayerStat stat="RageCost" value="0"/>
+		<PlayerStat stat="ManaPercentCost" value="0"/>
+		<PlayerStat stat="LifePercentCost" value="0"/>
+		<PlayerStat stat="ManaPerSecondCost" value="0"/>
+		<PlayerStat stat="LifePerSecondCost" value="0"/>
+		<PlayerStat stat="ManaPercentPerSecondCost" value="0"/>
+		<PlayerStat stat="LifePercentPerSecondCost" value="0"/>
+		<PlayerStat stat="ESPerSecondCost" value="0"/>
+		<PlayerStat stat="ESPercentPerSecondCost" value="0"/>
+		<PlayerStat stat="Str" value="64"/>
+		<PlayerStat stat="ReqStr" value="62"/>
+		<PlayerStat stat="Dex" value="249"/>
+		<PlayerStat stat="ReqDex" value="190"/>
+		<PlayerStat stat="Int" value="85"/>
+		<PlayerStat stat="ReqInt" value="96"/>
+		<PlayerStat stat="Devotion" value="0"/>
+		<PlayerStat stat="TotalEHP" value="4122.1891226159"/>
+		<PlayerStat stat="SecondMinimalMaximumHitTaken" value="1840.404040404"/>
+		<PlayerStat stat="Life" value="1730"/>
+		<PlayerStat stat="Spec:LifeInc" value="76"/>
+		<PlayerStat stat="LifeUnreserved" value="1730"/>
+		<PlayerStat stat="LifeUnreservedPercent" value="100"/>
+		<PlayerStat stat="LifeRegen" value="24.66"/>
+		<PlayerStat stat="LifeLeechGainRate" value="0"/>
+		<PlayerStat stat="Mana" value="601"/>
+		<PlayerStat stat="Spec:ManaInc" value="36"/>
+		<PlayerStat stat="ManaUnreserved" value="121.86"/>
+		<PlayerStat stat="ManaUnreservedPercent" value="20.276206322795"/>
+		<PlayerStat stat="ManaRegen" value="10.5"/>
+		<PlayerStat stat="ManaLeechGainRate" value="0"/>
+		<PlayerStat stat="TotalDegen" value="72.88"/>
+		<PlayerStat stat="TotalNetRegen" value="-37.72"/>
+		<PlayerStat stat="NetLifeRegen" value="-48.22"/>
+		<PlayerStat stat="NetManaRegen" value="10.5"/>
+		<PlayerStat stat="NetEnergyShieldRegen" value="0"/>
+		<PlayerStat stat="Ward" value="0"/>
+		<PlayerStat stat="EnergyShield" value="92"/>
+		<PlayerStat stat="Spec:EnergyShieldInc" value="0"/>
+		<PlayerStat stat="EnergyShieldRegen" value="0"/>
+		<PlayerStat stat="EnergyShieldLeechGainRate" value="0"/>
+		<PlayerStat stat="Evasion" value="11011"/>
+		<PlayerStat stat="Spec:EvasionInc" value="219"/>
+		<PlayerStat stat="MeleeEvadeChance" value="85.8"/>
+		<PlayerStat stat="ProjectileEvadeChance" value="85.8"/>
+		<PlayerStat stat="Armour" value="11"/>
+		<PlayerStat stat="Spec:ArmourInc" value="50"/>
+		<PlayerStat stat="PhysicalDamageReduction" value="1"/>
+		<PlayerStat stat="EffectiveMovementSpeedMod" value="2.53"/>
+		<PlayerStat stat="BlockChance" value="0"/>
+		<PlayerStat stat="SpellBlockChance" value="0"/>
+		<PlayerStat stat="AttackDodgeChance" value="0"/>
+		<PlayerStat stat="SpellDodgeChance" value="0"/>
+		<PlayerStat stat="SpellSuppressionChance" value="49"/>
+		<PlayerStat stat="FireResist" value="67"/>
+		<PlayerStat stat="FireResistOverCap" value="0"/>
+		<PlayerStat stat="ColdResist" value="58"/>
+		<PlayerStat stat="ColdResistOverCap" value="0"/>
+		<PlayerStat stat="LightningResist" value="60"/>
+		<PlayerStat stat="LightningResistOverCap" value="0"/>
+		<PlayerStat stat="ChaosResist" value="-60"/>
+		<PlayerStat stat="ChaosResistOverCap" value="0"/>
+		<PlayerStat stat="FullDPS" value="47520.088614599"/>
+		<FullDPSSkill skillPart="" source="" stat="3x Rain of Arrows" value="24521.169747885"/>
+		<FullDPSSkill skillPart="" source="" stat="Rain of Arrows" value="18991.9292304"/>
+		<FullDPSSkill skillPart="" source="MA" stat="Rain of Arrows" value="3175.5483144"/>
+		<FullDPSSkill skillPart="" source="Rain of Arrows" stat="Best Ignite DPS" value="831.44132191335"/>
+		<PlayerStat stat="PowerCharges" value="0"/>
+		<PlayerStat stat="PowerChargesMax" value="3"/>
+		<PlayerStat stat="FrenzyCharges" value="3"/>
+		<PlayerStat stat="FrenzyChargesMax" value="3"/>
+		<PlayerStat stat="EnduranceCharges" value="0"/>
+		<PlayerStat stat="EnduranceChargesMax" value="3"/>
+		<PlayerStat stat="ActiveTotemLimit" value="1"/>
+	</Build>
+	<Import lastAccountHash="74a23a258bb93f1669655a009ae14d1bec9b7909" lastRealm="PC" lastCharacterHash="ce58628f086f214d4d5ced4ec7b6f133d47c3d40"/>
+	<Calcs>
+		<Input name="misc_buffMode" string="EFFECTIVE"/>
+		<Input name="skill_number" number="4"/>
+		<Section collapsed="false" id="SkillSelect"/>
+		<Section collapsed="false" id="HitDamage"/>
+		<Section collapsed="false" id="Warcries"/>
+		<Section collapsed="false" id="Dot"/>
+		<Section collapsed="false" id="Speed"/>
+		<Section collapsed="false" id="Crit"/>
+		<Section collapsed="false" id="Impale"/>
+		<Section collapsed="false" id="SkillTypeStats"/>
+		<Section collapsed="false" id="HitChance"/>
+		<Section collapsed="false" id="Bleed"/>
+		<Section collapsed="false" id="Poison"/>
+		<Section collapsed="false" id="Ignite"/>
+		<Section collapsed="false" id="Decay"/>
+		<Section collapsed="false" id="LeechGain"/>
+		<Section collapsed="false" id="EleAilments"/>
+		<Section collapsed="false" id="MiscEffects"/>
+		<Section collapsed="false" id="Attributes"/>
+		<Section collapsed="false" id="Life"/>
+		<Section collapsed="false" id="Mana"/>
+		<Section collapsed="false" id="EnergyShield"/>
+		<Section collapsed="false" id="Ward"/>
+		<Section collapsed="false" id="Armour"/>
+		<Section collapsed="false" id="Evasion"/>
+		<Section collapsed="false" id="Resist"/>
+		<Section collapsed="false" id="Block"/>
+		<Section collapsed="false" id="MiscDefences"/>
+		<Section collapsed="false" id="DamageTaken"/>
+	</Calcs>
+	<Skills sortGemsByDPSField="FullDPS" matchGemLevelToCharacterLevel="false" sortGemsByDPS="true" defaultGemQuality="0" defaultGemLevel="20" showSupportGemTypes="ALL" showAltQualityGems="false">
+		<Skill mainActiveSkillCalcs="1" includeInFullDPS="false" label="" groupCount="nil" enabled="true" slot="Weapon 1" mainActiveSkill="1">
+			<Gem enableGlobal2="false" skillMinionSkillCalcs="1" level="15" enableGlobal1="true" skillId="BlinkArrow" skillMinionSkill="1" qualityId="Default" gemId="Metadata/Items/Gems/SkillGemBlinkArrow" quality="0" enabled="true" count="1" nameSpec="Blink Arrow" skillMinion="Clone"/>
+			<Gem enableGlobal2="false" level="15" enableGlobal1="true" skillId="SupportAdditionalCooldown" qualityId="Default" gemId="Metadata/Items/Gems/SupportGemSecondWind" quality="0" enabled="true" count="1" nameSpec="Second Wind"/>
+			<Gem enableGlobal2="false" level="15" enableGlobal1="true" skillId="QuickDodge" qualityId="Default" skillPart="1" gemId="Metadata/Items/Gems/SkillGemDash" quality="0" enabled="true" count="1" nameSpec="Dash"/>
+			<Gem enableGlobal2="false" level="14" enableGlobal1="true" skillId="NewPhaseRun" qualityId="Default" gemId="Metadata/Items/Gems/SkillGemNewPhaseRun" quality="0" enabled="true" count="1" nameSpec="Phase Run"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" includeInFullDPS="true" label="" groupCount="nil" enabled="true" slot="Helmet" mainActiveSkill="1">
+			<Gem enableGlobal2="false" level="15" enableGlobal1="true" skillId="RainOfArrows" skillMinionSkill="1" qualityId="Default" gemId="Metadata/Items/Gems/SkillGemRainOfArrows" quality="0" enabled="true" count="3" nameSpec="Rain of Arrows" skillMinion="SummonedPhantasm"/>
+			<Gem enableGlobal2="false" level="15" enableGlobal1="true" skillId="SupportRangedAttackTotem" qualityId="Default" gemId="Metadata/Items/Gems/SupportGemRangedAttackTotem" quality="0" enabled="true" count="1" nameSpec="Ballista Totem"/>
+			<Gem enableGlobal2="false" skillMinionSkillCalcs="1" level="15" enableGlobal1="true" skillId="SupportFocusedBallista" skillMinionSkill="1" qualityId="Default" skillPart="1" gemId="Metadata/Items/Gems/SupportGemFocusedBallista" quality="0" enabled="true" count="1" nameSpec="Focused Ballista" skillMinion="Clone"/>
+			<Gem enableGlobal2="false" level="15" enableGlobal1="true" skillId="SupportConcentratedEffect" qualityId="Default" gemId="Metadata/Items/Gems/SupportGemConcentratedEffect" quality="0" enabled="true" count="1" nameSpec="Concentrated Effect"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" includeInFullDPS="true" label="" groupCount="nil" enabled="true" slot="Body Armour" mainActiveSkill="1">
+			<Gem enableGlobal2="false" level="15" enableGlobal1="true" skillId="RainOfArrows" qualityId="Default" gemId="Metadata/Items/Gems/SkillGemRainOfArrows" quality="0" enabled="true" count="1" nameSpec="Rain of Arrows" skillMinion="SummonedPhantasm"/>
+			<Gem enableGlobal2="false" level="15" enableGlobal1="true" skillId="SupportPhysicalToLightning" qualityId="Default" gemId="Metadata/Items/Gems/SupportGemPhysicalToLightning" quality="0" enabled="true" count="1" nameSpec="Physical to Lightning"/>
+			<Gem enableGlobal2="false" level="15" enableGlobal1="true" skillId="SupportGemMirageArcher" qualityId="Default" gemId="Metadata/Items/Gems/SupportGemMirageArcher" quality="1" enabled="true" count="1" nameSpec="Mirage Archer"/>
+			<Gem enableGlobal2="false" level="15" enableGlobal1="true" skillId="SupportTrinity" qualityId="Default" gemId="Metadata/Items/Gems/SupportGemTrinity" quality="0" enabled="true" count="1" nameSpec="Trinity"/>
+			<Gem enableGlobal2="false" level="15" enableGlobal1="true" skillId="SupportConcentratedEffect" qualityId="Default" gemId="Metadata/Items/Gems/SupportGemConcentratedEffect" quality="0" enabled="false" count="1" nameSpec="Concentrated Effect"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" includeInFullDPS="false" label="" groupCount="nil" enabled="true" slot="Gloves" mainActiveSkill="1">
+			<Gem enableGlobal2="false" level="9" enableGlobal1="true" skillId="HeraldOfAsh" qualityId="Default" gemId="Metadata/Items/Gems/SkillGemHeraldOfAsh" quality="0" enabled="true" count="1" nameSpec="Herald of Ash"/>
+			<Gem enableGlobal2="false" level="14" enableGlobal1="true" skillId="HeraldOfIce" qualityId="Default" gemId="Metadata/Items/Gems/SkillGemHeraldOfIce" quality="0" enabled="true" count="1" nameSpec="Herald of Ice"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" includeInFullDPS="false" label="" groupCount="nil" enabled="true" slot="Boots" mainActiveSkill="1">
+			<Gem enableGlobal2="false" level="11" enableGlobal1="true" skillId="AccuracyAndCritsAura" qualityId="Default" gemId="Metadata/Items/Gems/SkillGemPrecision" quality="0" enabled="true" count="1" nameSpec="Precision"/>
+			<Gem enableGlobal2="false" level="14" enableGlobal1="true" skillId="SnipersMark" qualityId="Default" gemId="Metadata/Items/Gems/SkillGemProjectileWeakness" quality="0" enabled="true" count="1" nameSpec="Sniper&apos;s Mark"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" includeInFullDPS="false" label="" groupCount="nil" enabled="true" slot="Boots" mainActiveSkill="1">
+			<Gem enableGlobal2="false" level="14" enableGlobal1="true" skillId="Grace" qualityId="Default" gemId="Metadata/Items/Gems/SkillGemGrace" quality="0" enabled="true" count="1" nameSpec="Grace"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" includeInFullDPS="false" label="" groupCount="nil" enabled="true" mainActiveSkill="1">
+			<Gem enableGlobal2="false" level="14" enableGlobal1="true" skillId="BloodRage" qualityId="Default" skillPart="1" gemId="Metadata/Items/Gems/SkillGemBloodRage" quality="0" enabled="true" count="1" nameSpec="Blood Rage"/>
+		</Skill>
+		<Skill mainActiveSkillCalcs="1" includeInFullDPS="false" label="" groupCount="nil" source="Item:11:Hrimsorrow, Goathide Gloves" enabled="true" slot="Gloves" mainActiveSkill="1">
+			<Gem enableGlobal2="false" level="1" enableGlobal1="true" skillId="EnchantmentOfFuryOnHit" qualityId="Default" quality="0" enabled="true" count="1" nameSpec="Word of Fury"/>
+		</Skill>
+	</Skills>
+	<Tree activeSpec="1">
+		<Spec title="With Hrimsorrow" ascendClassId="1" masteryEffects="{65528,6462},{41163,57074},{53615,34383},{44316,64381},{37502,36967}" nodes="22266,23471,56646,5237,36281,25067,33558,36221,31315,50338,3469,41536,42178,64878,62712,31508,2185,51420,50150,29089,39665,3309,57240,65528,45035,63139,42964,36687,19858,38149,20807,18703,58427,46344,9206,50459,63620,5408,930,65224,23912,53114,39718,9786,25178,34678,44316,26528,41250,3187,6799,47743,58271,61306,63194,64265,45436,5616,15842,32555,12146,16851,6913,4944,30894,24432,11597,6538,2715,4849,6654,54142,37502,53002,51881,41163,9373,465,38662,12412,53615,33645,60942,27536,25511,12068,4481,19069,64709" treeVersion="3_17" classId="2">
+			<EditedNodes/>
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABgIBV1b6W6_dRhR1jblh64MWjX16U8SiDY2iQKTC_W70-HsUCInI3MPmcaGa8Qzt35j_-K_r9qOn1I9PTZKVBVFHSQ-1CCP2-IQVIAOi_shdaM96myYmOmJah3atHGegoSIMcxqPun_jn-969tr7CbF8FfA94n8rL3JB0xsBE1B4rl9wLU0ZigqbEvEZ_tN-kn7PCsqpoMsknQHRlwYwfNFvg23uDmuQY6cvJBGBSn38xQAFGT7_-Pt9rRyQZ5J-3vKgy4ZP0W8=
+			</URL>
+			<Sockets/>
+		</Spec>
+		<Spec title="Without Hrimsorrow" ascendClassId="1" masteryEffects="{44316,64381},{44179,13267},{53615,34383},{41163,57074},{37502,36967}" nodes="22266,23471,56646,5237,36281,25067,33558,36221,61306,50338,3469,41536,42178,64878,62712,31508,2185,50150,29089,39665,3309,57240,45436,63139,42964,33196,36687,19858,16851,20807,18703,58427,46344,9206,50459,12146,5408,930,65224,23912,5616,6799,9786,25178,34678,44316,43385,31315,41250,3187,19069,4481,58474,12068,63194,25511,27536,60942,53114,32555,53615,12412,38662,4944,465,9373,41163,6538,53002,4849,6654,37502,54142,2715,51881,11597,24432,30894,6913,63620,38149,33645,39718,45035,44179,15842,64265,47743,64709" treeVersion="3_17" classId="2">
+			<EditedNodes/>
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABgIBV1b6W6_dRhR1jblh64MWjX3vesSiDY2iQKTC_W70-HsUCInD5nGhmvEM7d-YsXz2o6fUgayPT02SQdNRR0kPtQgj9i9yFSADov7IXWgV8BqPJjpiWod2rRypeXpToSIMc0p9EYHkai8k9tpjp2uQ7g7Pen8r0W8wfJcGE1AB0SSdoMsZis8KEvEZ_pJ-034Km8qpLU1fcHiuGwH4hJUFg22bJq_rrJM94vsJun_8xQAF-32tHIZP0W_e8qDLkGeSfjPTrJM=
+			</URL>
+			<Sockets/>
+		</Spec>
+	</Tree>
+	<Notes>
+		------------[ 2-12 ]-------------
+
+^x70FF70Galvanic Arrow^7 + ^x70FF70Mirage Archer^7 + ^x70FF70Onslaught^7
+
+^x70FF70Shrapnel Ballista^7 + ^x70FF70Pierce^7/^7^x70FF70Added Cold^7^7
+
+^x70FF70Dash^7/^x7070FFFrostblink^7
+
+^x70FF70Blink Arrow^7
+
+           ------------[ 12-31* ]-------------
+
+^x70FF70Rain Of Arrows^7 + ^x70FF70Mirage Archer^7 + ^x70FF70Onslaught^7
+
+^x70FF70Rain Of Arrows^7 + ^xE05030Ballista Totem^7 + ^x70FF70Added Cold^7
+
+^x70FF70Dash^7^7/^x7070FFFrostblink^7
+
+^x70FF70Blink Arrow^7
+
+^xE05030Vitality^7
+
+^xE05030Herald of Ash^7 + ^x70FF70Herald of Ice^7
+
+^x70FF70Bloodrage^7
+
+^x70FF70Sniper&apos;s Mark^7
+
+^x70FF70Precision^7 (if needed)
+
+------------[ 4-Link Setup after conversion ]-------------
+
+^x70FF70Rain of Arrows^7 + ^x70FF70Mirage Archer^7 +^x7070FF Physical to Lightning^7 +^x7070FF Trinity^7
+
+
+^x70FF70Rain Of Arrows^7 + ^xE05030Ballista Totem^7 + ^x70FF70Added Cold^7 + ^x70FF70Faster Attacks^7
+
+^x70FF70Dash^7^7/^x7070FFFrostblink^7
+
+^x70FF70Blink Arrow^7
+
+^xE05030Vitality^7
+
+^xE05030Herald of Ash^7 + ^x70FF70Herald of Ice^7
+
+^x70FF70Bloodrage^7
+
+^x70FF70Sniper&apos;s Mark^7
+
+^x70FF70Precision^7 (if needed)
+
+
+   ------------[ Final setup from act 6+ ]-------------
+
+
+^x70FF70Rain of Arrows^7 + ^x70FF70Mirage Archer^7 +^x7070FF Trinity ^7^7+ ^x7070FFPhysical to Lightning^7 / ^x7070FFConcentrated Effect^7 / ^xE05030Elemental Damage With Attacks
+^7
+^x70FF70Rain Of Arrows^7 + ^xE05030Ballista Totem^7 + ^x70FF70^x7070FFConcentrated Effect^7^7 + ^x70FF70Focused Ballista^7
+
+^x70FF70Dash^7^7/^x7070FFFrostblink^7 + ^x70FF70Blink Arrow^7 + ^x70FF70Second Wind^7 + ^x70FF70Bloodrage^7^7
+
+^xE05030Vitality^7 + ^xE05030Herald of Ash^7 + ^x70FF70Herald of Ice^7 + ^x70FF70Grace^7
+
+^x70FF70Sniper&apos;s Mark^7 + ^x70FF70Precision^7 (if needed)
+	</Notes>
+	<TreeView searchStr="" zoomY="-319.89052133451" showHeatMap="false" zoomLevel="9" showStatDifferences="true" zoomX="-1224.6382238886"/>
+	<Items activeItemSet="1" useSecondWeaponSet="false">
+		<Item id="1">
+			Rarity: MAGIC
+Constant Quicksilver Flask of the Gazelle
+Unique ID: 39aab989d628b96e6d9f5b82ed7a7620700e491ac74003de99f887023633387b
+Item Level: 14
+Quality: 0
+LevelReq: 4
+Implicits: 0
+18% increased Charge Recovery
+41% increased Evasion Rating during Flask effect
+		</Item>
+		<Item id="2">
+			Rarity: NORMAL
+Rusted Spike
+Unique ID: 1c0e0fd56e016dad1557d536c7cfadbfdb07babdad8ce7f28bb638c05407a5d0
+Item Level: 3
+Quality: 0
+Sockets: G-G-G
+Implicits: 1
++25% to Global Critical Strike Multiplier
+		</Item>
+		<Item id="3">
+			Rarity: RARE
+Foe Thunder
+Ranger Bow
+Unique ID: 07c6af75f9e0d322fa3efd99609ba690e59674897878b19b06372af2ee006903
+Item Level: 58
+Quality: 0
+Sockets: G-G-G-G
+LevelReq: 60
+Implicits: 0
++37 to Dexterity
+102% increased Physical Damage
+Adds 78 to 134 Fire Damage
+18% increased Stun Duration on Enemies
++34 to Accuracy Rating
+{crafted}8% increased Attack Speed
+		</Item>
+		<Item id="4">
+			Rarity: RARE
+Woe Stinger
+Feathered Arrow Quiver
+Unique ID: a3872493fd745a7ca6937413739172afc7819531bd64e3d5f0d7349e5913f0b4
+Item Level: 40
+LevelReq: 30
+Implicits: 1
+23% increased Projectile Speed
++43 to maximum Life
++13% to Fire Resistance
++28% to Cold Resistance
+11% increased Projectile Speed
+{crafted}Adds 4 to 36 Lightning Damage to Attacks
+		</Item>
+		<Item id="5">
+			Rarity: RARE
+Golem Ward
+Noble Tricorne
+Evasion: 288
+EvasionBasePercentile: 0.1196
+Unique ID: a1735fe72d2b5dc3fd6fc2bc7803d2c74e056190e4122b23d2f8c29c28164c0a
+Item Level: 46
+Quality: 0
+Sockets: G-R-G-G
+LevelReq: 47
+Implicits: 0
+22% increased Evasion Rating
++40 to maximum Life
+Regenerate 23 Life per second
++20% to Fire Resistance
++23% to Lightning Resistance
+10% increased Stun and Block Recovery
+		</Item>
+		<Item id="6">
+			Rarity: RARE
+Demon Wrap
+Oiled Coat
+Evasion: 160
+EvasionBasePercentile: 0.7432
+Energy Shield: 36
+EnergyShieldBasePercentile: 0.7158
+Unique ID: db5fe89e49205f2b4b83ad162cc8c1bb12dda8d0e3efba70067ed8e53cfc2d8b
+Item Level: 25
+Quality: 0
+Sockets: B-G-G-B
+LevelReq: 22
+Implicits: 0
+14% increased Evasion and Energy Shield
++41 to maximum Life
++14% to Fire Resistance
++10% to Lightning Resistance
+9% increased Stun and Block Recovery
+{crafted}+19% to Cold Resistance
+		</Item>
+		<Item id="7">
+			Rarity: RARE
+Pain Locket
+Rustic Sash
+Unique ID: 15d7f9a74ba17cab4b8eaa7bbe1c38c3b912c418faed0df731340398bdd589cd
+Item Level: 53
+LevelReq: 40
+Implicits: 1
+23% increased Global Physical Damage
++7 to Armour
++29 to maximum Energy Shield
++57 to maximum Life
++24% to Lightning Resistance
+{crafted}+27% to Cold Resistance
+		</Item>
+		<Item id="8">
+			Rarity: MAGIC
+Wide Granite Flask of Piercing
+Unique ID: 39a9855071082345e5d860c4ec6d1d6ac366abbd728e267372acac580788cb67
+Item Level: 39
+Quality: 0
+LevelReq: 27
+Implicits: 0
++18 to Maximum Charges
+33% increased Critical Strike Chance during Flask Effect
+		</Item>
+		<Item id="9">
+			Rarity: NORMAL
+Superior Quicksilver Flask
+Unique ID: 6fd2275a05cd98dc0ae793c3d85254c6a91e0a154bc23cc4a3dd93eda60a9bf7
+Item Level: 4
+Quality: 5
+LevelReq: 4
+Implicits: 0
+		</Item>
+		<Item id="10">
+			Rarity: NORMAL
+Hallowed Mana Flask
+Unique ID: 880468e8bc1e28bc08c54bef0bad7b46528f706b4622045ca2634df4a5d1cbf9
+Item Level: 42
+Quality: 0
+LevelReq: 42
+Implicits: 0
+		</Item>
+		<Item id="11">
+			Rarity: UNIQUE
+Hrimsorrow
+Goathide Gloves
+Evasion: 76
+EvasionBasePercentile: 0.1
+Unique ID: cb497caffeccce9c0013ec97bd27ce8559411886edfa0c86d22002bb175093d2
+Item Level: 13
+Quality: 0
+Sockets: R-G G
+LevelReq: 9
+Implicits: 1
+{crafted}Trigger Word of Fury on Hit
++20 to Strength
+Adds 5 to 14 Cold Damage to Spells and Attacks
++43 to Evasion Rating
++24% to Cold Resistance
+50% of Physical Damage Converted to Cold Damage
+Reflects 10 Cold Damage to Melee Attackers
+		</Item>
+		<Item id="12">
+			Rarity: MAGIC
+Simmering Divine Life Flask of Sealing
+Unique ID: 4287a8ae7168b27b1c89401d790d3575a8ceedc357978183c7ae0b9a9770bf17
+Item Level: 61
+Quality: 0
+LevelReq: 60
+Implicits: 0
+54% reduced Amount Recovered
+135% increased Recovery rate
+50% of Recovery applied Instantly
+Grants Immunity to Bleeding for 6 seconds if used while Bleeding
+Grants Immunity to Corrupted Blood for 6 seconds if used while affected by Corrupted Blood
+		</Item>
+		<Item id="13">
+			Rarity: RARE
+Viper Trail
+Deerskin Boots
+Evasion: 120
+EvasionBasePercentile: 0.9394
+Energy Shield: 3
+EnergyShieldBasePercentile: 1
+Unique ID: 4db562ea5ecc63c40d5817723884b736b4f16ec6a58df273da25e1df3d337a70
+Item Level: 25
+Quality: 0
+Sockets: G-G-B G
+LevelReq: 22
+Implicits: 1
+{crafted}0.5% of Damage Leeched as Life if you&apos;ve Killed Recently
++12 to Dexterity
+32% increased Evasion Rating
++3 to maximum Energy Shield
++19% to Fire Resistance
+15% increased Movement Speed
+{crafted}+17% to Lightning Resistance
+		</Item>
+		<Item id="14">
+			Rarity: MAGIC
+Icy Two-Stone Ring of Craft
+Unique ID: 28168f30e188755192f12da87c458745a65f7b32ddeb564b276f562b8aa4bd1a
+Item Level: 23
+LevelReq: 20
+Implicits: 1
++15% to Fire and Lightning Resistances
+Adds 5 to 11 Cold Damage to Attacks
+{crafted}+20% to Fire Resistance
+		</Item>
+		<Item id="15">
+			Rarity: RARE
+Rapture Scarab
+Lapis Amulet
+Unique ID: d99f12edc8b7cdb1691222018928e58590023e43fb1da5106399277bd9487709
+Item Level: 27
+LevelReq: 19
+Implicits: 1
++29 to Intelligence
++12 to Intelligence
+8% increased Cold Damage
++11 to maximum Energy Shield
++11% to Lightning Resistance
+		</Item>
+		<Item id="16">
+			Rarity: RARE
+Agony Knuckle
+Two-Stone Ring
+Unique ID: 6f63ea235b11d77f6701198e58f8afce89cdaf9adea659eaf13bb175e5bd50d0
+Item Level: 38
+LevelReq: 28
+Implicits: 1
++12% to Cold and Lightning Resistances
+Adds 1 to 2 Physical Damage to Attacks
+Adds 5 to 13 Fire Damage to Attacks
+8% increased Lightning Damage
+Adds 2 to 34 Lightning Damage to Attacks
+Regenerate 4.4 Life per second
++18% to Fire Resistance
+		</Item>
+		<Item variant="4" id="17">
+			Rarity: UNIQUE
+Doomfletch
+Royal Bow
+Variant: Pre 2.0.0
+Variant: Pre 2.6.0
+Variant: Pre 3.1.0
+Variant: Current
+Selected Variant: 4
+Royal Bow
+Quality: 20
+Sockets: G-G-G-G-G-G
+LevelReq: 28
+Implicits: 2
+{variant:2}{range:0.5}(6-12)% increased Elemental Damage with Attack Skills
+{variant:3,4}{range:0.78}(20-24)% increased Elemental Damage with Attack Skills
+{variant:2,3}{range:0.5}Adds (8-12) to (16-20) Physical Damage
+{variant:4}{range:0.866}Adds (12-16) to (20-24) Physical Damage
+{range:0.646}(10-14)% increased Attack Speed
+{variant:1,2,3}{range:0.5}(30-40)% increased Critical Strike Chance
+60% increased Mana Regeneration Rate
+{variant:1,2,3}Gain 110% of Bow Physical Damage as Extra Damage of an Element
+{variant:4}Gain 100% of Bow Physical Damage as Extra Damage of an Element
+			<ModRange range="0.5" id="1"/>
+			<ModRange range="0.78" id="2"/>
+			<ModRange range="0.5" id="3"/>
+			<ModRange range="0.866" id="4"/>
+			<ModRange range="0.646" id="5"/>
+			<ModRange range="0.5" id="6"/>
+		</Item>
+		<Item variant="4" id="18">
+			Rarity: UNIQUE
+Doomfletch&apos;s Prism
+Royal Bow
+Variant: Pre 2.0.0
+Variant: Pre 2.6.0
+Variant: Pre 3.1.0
+Variant: Current
+Selected Variant: 4
+Royal Bow
+Quality: 20
+Sockets: G-G-G-G-G-G
+LevelReq: 40
+Implicits: 2
+{variant:2}{range:0.5}(6-12)% increased Elemental Damage with Attack Skills
+{variant:3,4}{range:0.927}(20-24)% increased Elemental Damage with Attack Skills
+{variant:2,3}{range:0.5}Adds (8-12) to (16-20) Physical Damage
+{variant:4}{range:0.841}Adds (12-16) to (20-24) Physical Damage
+{range:0.841}(10-14)% increased Attack Speed
+{variant:1,2,3}{range:0.5}(30-40)% increased Critical Strike Chance
+60% increased Mana Regeneration Rate
+{variant:1,2,3}Gain 110% of Bow Physical Damage as Extra Damage of each Element
+{variant:4}Gain 100% of Bow Physical Damage as Extra Damage of each Element
+			<ModRange range="0.5" id="1"/>
+			<ModRange range="0.927" id="2"/>
+			<ModRange range="0.5" id="3"/>
+			<ModRange range="0.841" id="4"/>
+			<ModRange range="0.841" id="5"/>
+			<ModRange range="0.5" id="6"/>
+		</Item>
+		<Item variant="5" id="19">
+			Rarity: UNIQUE
+Infractem
+Decimation Bow
+Variant: Pre 1.2.0
+Variant: Pre 2.6.0
+Variant: Pre 3.7.0
+Variant: Pre 3.17.0
+Variant: Current
+Selected Variant: 5
+Decimation Bow
+Quality: 20
+Sockets: G-G-G-G-G-G
+LevelReq: 53
+Implicits: 1
+{range:1}(30-50)% increased Critical Strike Chance
+{variant:1,2}{range:0.5}(90-100)% increased Physical Damage
+{variant:3,4}{range:0.5}(110-125)% increased Physical Damage
+{variant:5}{range:0.72}(70-80)% increased Physical Damage
+{variant:2,3,4,5}{range:0.5}Adds (25-35) to (36-45) Physical Damage
+{range:0.5}+(20-30) to Dexterity
+{variant:1,2,3}{range:0.5}+(200-250) to Accuracy Rating
+{variant:5,4}{range:0.5}+(350-400) to Accuracy Rating
+Arrows Pierce all Targets
+10% increased Movement Speed
+{variant:1,2}Cannot Leech
+{variant:3,4,5}Cannot Leech Life
+			<ModRange range="1" id="1"/>
+			<ModRange range="0.5" id="2"/>
+			<ModRange range="0.5" id="3"/>
+			<ModRange range="0.72" id="4"/>
+			<ModRange range="0.5" id="5"/>
+			<ModRange range="0.5" id="6"/>
+			<ModRange range="0.5" id="7"/>
+			<ModRange range="0.5" id="8"/>
+		</Item>
+		<Item id="20">
+			Rarity: RARE
+Pain Branch
+Steelwood Bow
+Item Level: 64
+Quality: 20
+Sockets: G-G-G-G
+LevelReq: 57
+Implicits: 1
+6% increased Movement Speed
+Bow
+Critical Strike Chance: 5.50%
+Attacks per Second: 1.40
++25 to Dexterity
+Adds 115 to 229 Fire Damage
+Adds 12 to 221 Lightning Damage
+26% increased Projectile Speed
+{crafted}Adds 42 to 79 Cold Damage
+		</Item>
+		<Slot name="Weapon 1" itemId="20"/>
+		<Slot name="Flask 3" itemId="8"/>
+		<Slot name="Gloves" itemId="11"/>
+		<Slot name="Belt" itemId="7"/>
+		<Slot name="Flask 5" itemId="9"/>
+		<Slot name="Helmet" itemId="5"/>
+		<Slot name="Flask 1" itemId="12"/>
+		<Slot name="Flask 4" itemId="1"/>
+		<Slot name="Flask 2" itemId="10"/>
+		<Slot name="Weapon 2" itemId="4"/>
+		<Slot name="Weapon 1 Swap" itemId="2"/>
+		<Slot name="Ring 2" itemId="14"/>
+		<Slot name="Body Armour" itemId="6"/>
+		<Slot name="Ring 1" itemId="16"/>
+		<Slot name="Boots" itemId="13"/>
+		<Slot name="Amulet" itemId="15"/>
+		<ItemSet useSecondWeaponSet="false" id="1">
+			<Slot name="Weapon 1Swap Abyssal Socket 5" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 2" itemId="0"/>
+			<Slot name="Weapon 1" itemId="20"/>
+			<Slot name="Boots Abyssal Socket 5" itemId="0"/>
+			<Slot name="Weapon 1Swap Abyssal Socket 2" itemId="0"/>
+			<Slot name="Belt Abyssal Socket 2" itemId="0"/>
+			<Slot name="Flask 3" itemId="8"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 3" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 5" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 5" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 4" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 6" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 6" itemId="0"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 1" itemId="0"/>
+			<Slot name="Boots Abyssal Socket 3" itemId="0"/>
+			<Slot name="Helmet Abyssal Socket 1" itemId="0"/>
+			<Slot name="Belt Abyssal Socket 6" itemId="0"/>
+			<Slot name="Helmet Abyssal Socket 2" itemId="0"/>
+			<Slot name="Gloves" itemId="11"/>
+			<Slot name="Helmet Abyssal Socket 3" itemId="0"/>
+			<Slot name="Weapon 1Swap Abyssal Socket 1" itemId="0"/>
+			<Slot name="Helmet Abyssal Socket 4" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 1" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 4" itemId="0"/>
+			<Slot name="Belt" itemId="7"/>
+			<Slot name="Gloves Abyssal Socket 4" itemId="0"/>
+			<Slot name="Boots Abyssal Socket 4" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 2" itemId="0"/>
+			<Slot name="Flask 5" itemId="9"/>
+			<Slot name="Boots Abyssal Socket 2" itemId="0"/>
+			<Slot name="Belt Abyssal Socket 3" itemId="0"/>
+			<Slot name="Body Armour Abyssal Socket 1" itemId="0"/>
+			<Slot name="Gloves Abyssal Socket 1" itemId="0"/>
+			<Slot name="Helmet Abyssal Socket 5" itemId="0"/>
+			<Slot name="Helmet Abyssal Socket 6" itemId="0"/>
+			<Slot name="Helmet" itemId="5"/>
+			<Slot name="Flask 1" itemId="12"/>
+			<Slot name="Gloves Abyssal Socket 5" itemId="0"/>
+			<Slot name="Body Armour Abyssal Socket 2" itemId="0"/>
+			<Slot name="Boots Abyssal Socket 6" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 3" itemId="0"/>
+			<Slot name="Weapon 2 Abyssal Socket 3" itemId="0"/>
+			<Slot name="Belt Abyssal Socket 4" itemId="0"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 2" itemId="0"/>
+			<Slot name="Belt Abyssal Socket 1" itemId="0"/>
+			<Slot name="Body Armour Abyssal Socket 3" itemId="0"/>
+			<Slot name="Flask 4" itemId="1"/>
+			<Slot name="Flask 2" itemId="10"/>
+			<Slot name="Belt Abyssal Socket 5" itemId="0"/>
+			<Slot name="Weapon 1Swap Abyssal Socket 3" itemId="0"/>
+			<Slot name="Weapon 2" itemId="4"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 6" itemId="0"/>
+			<Slot name="Boots Abyssal Socket 1" itemId="0"/>
+			<Slot name="Body Armour Abyssal Socket 4" itemId="0"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 4" itemId="0"/>
+			<Slot name="Weapon 2 Swap" itemId="0"/>
+			<Slot name="Weapon 1 Swap" itemId="2"/>
+			<Slot name="Weapon 1Swap Abyssal Socket 6" itemId="0"/>
+			<Slot name="Ring 2" itemId="14"/>
+			<Slot name="Gloves Abyssal Socket 2" itemId="0"/>
+			<Slot name="Body Armour Abyssal Socket 6" itemId="0"/>
+			<Slot name="Weapon 1 Abyssal Socket 1" itemId="0"/>
+			<Slot name="Body Armour" itemId="6"/>
+			<Slot name="Gloves Abyssal Socket 3" itemId="0"/>
+			<Slot name="Ring 1" itemId="16"/>
+			<Slot name="Weapon 1Swap Abyssal Socket 4" itemId="0"/>
+			<Slot name="Body Armour Abyssal Socket 5" itemId="0"/>
+			<Slot name="Gloves Abyssal Socket 6" itemId="0"/>
+			<Slot name="Boots" itemId="13"/>
+			<Slot name="Weapon 2Swap Abyssal Socket 5" itemId="0"/>
+			<Slot name="Amulet" itemId="15"/>
+		</ItemSet>
+	</Items>
+	<Config>
+		<Input name="configResonanceCount" number="50"/>
+		<Input name="useFrenzyCharges" boolean="true"/>
+	</Config>
+</PathOfBuilding>
